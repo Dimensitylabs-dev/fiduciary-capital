@@ -1,43 +1,34 @@
-# Fiduciary Capital website
+# Fiduciary Capital website, option 3: investment platform
 
-Modern, animated marketing website for Fiduciary Capital (AMFI-registered mutual fund distributor, Vasai).
-Built with Next.js 16 (App Router), React 19, Tailwind CSS 4, Motion and next-themes.
+A public website built around a working goal planner. Next.js 16 (App Router), React 19, Tailwind CSS 4 and Motion.
+Options 1 and 2 are separate designs on their own branches.
 
-## Run locally
+## Run
 
 ```bash
 npm install
-npm run dev        # http://localhost:3000
+npm run dev          # http://localhost:3001
+npm run typecheck
+npm run build && npm start
 ```
 
-## Production
+Copy `.env.example` to `.env.local` and fill in the SMTP details so enquiries are emailed. Without them the form
+tells visitors to call or use WhatsApp. `npm run build:preview` makes a static copy in `out/`, where the form cannot send.
 
-```bash
-cp .env.example .env.local   # fill in SMTP details so the contact form emails enquiries
-npm run build
-npm start
-```
-
-Deploys as-is to Vercel, Netlify, or any Node host. Set the variables from `.env.example` in the host's settings.
-
-`npm run build:preview` creates a static, server-less copy in `out/` for demos (the contact form shows a demo confirmation there).
-Serve it with `npx serve out`.
-
-## Where to edit things
+## Where to edit
 
 | What | File |
 | --- | --- |
-| Phone, email, address, ARN, social links, client login URL | `lib/site.ts` |
-| Services, products, testimonials, achievements, gallery, FAQs, articles | `lib/content.ts` |
-| Brand colours (logo blue, peacock green), light and dark theme | `app/globals.css` |
-| Calculator maths | `lib/finance.ts` |
-| Gallery photos and logo | `public/images/` |
+| Phone, email, address, registrations, social links, client login | `lib/site.ts` |
+| Products, services, achievements, testimonials, gallery, FAQs, blog | `lib/content.ts` |
+| Goals, default amounts, inflation and return assumptions | `lib/goals.ts` |
+| Calculator formulas | `lib/finance.ts` |
+| Colours for both themes, type scale, motion | `app/globals.css` |
+| Redirects from the previous website | `next.config.ts` |
 
-**Before launch:** the testimonials in `lib/content.ts` are samples written for the presentation. Replace them with real, consented
-client feedback. Add the Instagram URL in `lib/site.ts` (the icon stays hidden until it is set).
+## Before public launch
 
-## Pages
-
-Home · About · Achievements & gallery · Testimonials · 6 service pages · 8 product pages · Calculators (SIP, child education,
-child wedding, retirement, dream home, dream car, dream vacation, custom goal) · Insights (3 articles) · Contact · Privacy · Terms.
-SEO: per-page metadata, Open Graph, JSON-LD (FinancialService), sitemap.xml, robots.txt.
+- Replace the sample testimonials in `lib/content.ts` with real, consented quotes and set `testimonialsAreSamples` to `false`.
+  Until then each quote shows a "Sample" label and the testimonials page is hidden from search engines.
+- Ask the client to confirm the FAQ answers, including how they are paid.
+- Set the SMTP variables on the host and send a test enquiry.

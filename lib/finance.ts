@@ -80,8 +80,8 @@ export function inr(n: number, compact = true) {
   if (!isFinite(n)) return "₹0";
   const v = Math.round(n);
   if (compact) {
-    if (Math.abs(v) >= 1e7) return `₹${(v / 1e7).toFixed(2)} Cr`;
-    if (Math.abs(v) >= 1e5) return `₹${(v / 1e5).toFixed(2)} L`;
+    if (Math.abs(v) >= 1e7) return `₹${(v / 1e7).toFixed(2).replace(".00", "")} Cr`;
+    if (Math.abs(v) >= 1e5) return `₹${(v / 1e5).toFixed(2).replace(".00", "")} L`;
   }
   return `₹${v.toLocaleString("en-IN")}`;
 }

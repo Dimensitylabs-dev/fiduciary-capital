@@ -1,29 +1,22 @@
 import type { Metadata } from "next";
-import { PageHero } from "@/components/PageHero";
-import { Calculators } from "@/components/calculators/Calculators";
-import { CtaBand } from "@/components/CtaBand";
+import { PageIntro } from "@/components/layout/PageIntro";
+import { Calculators } from "@/components/planner/Calculators";
+import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Financial Calculators: SIP, Retirement, Child Education & Dream Goals",
-  description: "Free animated calculators for SIP, retirement corpus, child education, child wedding, dream home, dream car, dream vacation and custom goals.",
-  keywords: ["SIP calculator", "retirement calculator", "child education calculator", "goal planning calculator", "dream car calculator"],
+  title: "SIP, retirement and goal calculators",
+  description: "Free calculators for SIP, retirement, child's education, wedding, home, car, vacation and custom goals.",
   alternates: { canonical: "/calculators" },
 };
 
 export default function CalculatorsPage() {
   return (
     <>
-      <PageHero
-        eyebrow="Financial calculators"
-        title="Put a number"
-        accent="on your dreams."
-        text="Choose a goal, move the sliders and watch your plan come to life. Every result updates instantly."
-        crumbs={[{ label: "Calculators" }]}
-      />
-      <section className="container-x pb-10">
+      <PageIntro accent="Calculators" text="Drag a slider, or click any figure and type your own." />
+      <section className="wrap py-12 pb-24 md:py-16 md:pb-32">
         <Calculators />
+        <p className="mt-8 text-sm text-muted lg:ml-[16.5rem]">Results are illustrations that assume constant returns and inflation. They are not a promise of future returns. {site.disclaimer}</p>
       </section>
-      <CtaBand title="Turn this number into a real plan." text="We will pick the right funds, set up your SIPs and review progress with you every year." />
     </>
   );
 }

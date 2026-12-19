@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
-import { LegalPage } from "@/components/LegalPage";
+import { LegalPage } from "@/components/layout/LegalPage";
 import { site } from "@/lib/site";
 
-export const metadata: Metadata = { title: "Terms & Conditions", alternates: { canonical: "/terms" } };
+export const metadata: Metadata = { title: "Terms and conditions", alternates: { canonical: "/terms" } };
 
 export default function Terms() {
   return (
     <LegalPage
-      title="Terms & Conditions"
+      title="Terms and conditions"
       updated="December 2026"
       sections={[
         { h: "About this website", p: [`This website is operated by ${site.name}, an AMFI-registered mutual fund distributor (${site.registrations.arn}). By using it you agree to these terms.`] },

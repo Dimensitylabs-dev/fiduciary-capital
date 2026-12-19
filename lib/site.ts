@@ -3,7 +3,7 @@ export const site = {
   shortName: "Fiduciary",
   tagline: "Invest to achieve your financial goals",
   description:
-    "Fiduciary Capital is an AMFI-registered mutual fund distributor in Vasai, Maharashtra, helping families plan for retirement, children's education, a dream home and long-term wealth through mutual funds, SIPs, insurance, PMS, bonds and more.",
+    "Fiduciary Capital is an AMFI-registered mutual fund distributor in Vasai, Maharashtra. Plan retirement, education, a home and long-term wealth with mutual funds, SIPs, insurance, PMS, bonds and more.",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://fiduciarycapital.in",
   founded: 2020,
   founder: "Ms. Aishwarya Ravindra Mohol",
@@ -34,3 +34,5 @@ export const site = {
 };
 
 export const yearsOfExperience = Math.max(6, new Date().getFullYear() - site.founded);
+
+export const whatsappLink = (text: string) => `${site.whatsapp}?text=${encodeURIComponent(text)}`;

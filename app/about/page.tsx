@@ -1,100 +1,59 @@
 import type { Metadata } from "next";
-import Image from "next/image";
-import { Briefcase, GraduationCap, Landmark, LineChart } from "lucide-react";
-import { PageHero } from "@/components/PageHero";
-import { Reveal } from "@/components/ui/Reveal";
-import { SectionHeading } from "@/components/ui/SectionHeading";
-import { SpotlightCard } from "@/components/ui/SpotlightCard";
-import { WhyUs, Process } from "@/components/home/Sections";
-import { Achievements } from "@/components/Achievements";
-import { CtaBand } from "@/components/CtaBand";
+import { FounderPhoto } from "@/components/home/Founder";
+import { ProcessStory } from "@/components/home/ProcessStory";
+import { Closing } from "@/components/layout/Closing";
+import { PageIntro } from "@/components/layout/PageIntro";
 import { site } from "@/lib/site";
+import { Accent } from "@/components/ui/Accent";
 
 export const metadata: Metadata = {
-  title: "About Us",
-  description: `Founded in ${site.founded} by ${site.founder}, Fiduciary Capital provides professional, goal-based financial guidance to families in Vasai and beyond.`,
+  title: "About us",
+  description: `Founded in ${site.founded} by ${site.founder}, Fiduciary Capital provides financial services to individuals and families from Vasai, Maharashtra.`,
   alternates: { canonical: "/about" },
 };
 
-const journey = [
-  { icon: GraduationCap, title: "Engineering & finance", text: "Bachelor of Engineering from Mumbai University and a post-graduation in Finance from Symbiosis International University." },
-  { icon: Landmark, title: "Treasury at Axis Bank", text: "Handled capital account transactions such as FDI and ODI, and current account deals, inward and outward." },
-  { icon: LineChart, title: "Corporate forex at IndusInd", text: "Managed forex deals for large corporates, building deep expertise in markets and risk." },
-  { icon: Briefcase, title: "Fiduciary Capital", text: "Founded in 2020 to offer risk management, tax planning, investments, loans, fund raising and private equity advice." },
+const path = [
+  ["Engineering and finance", "Bachelor of Engineering from Mumbai University, then a postgraduate degree in finance from Symbiosis International University."],
+  ["Treasury, Axis Bank", "Foreign exchange deals for capital account transactions such as FDI and ODI, and for inward and outward current account transactions."],
+  ["Corporate forex, IndusInd Bank", "Foreign exchange deals for large corporate clients."],
+  [`Fiduciary Capital, ${site.founded}`, "Her own consultancy, working across risk management, tax planning, loans, fund raising and private equity."],
 ];
 
 export default function AboutPage() {
   return (
     <>
-      <PageHero
-        eyebrow="About us"
-        title="Built on trust,"
-        accent="driven by your goals."
-        text={`Fiduciary Capital was founded in ${site.founded} to bring professional financial services to clients across every area of personal finance.`}
-        crumbs={[{ label: "About us" }]}
-      />
-
-      <section className="container-x py-20 md:py-28">
-        <div className="grid items-center gap-14 lg:grid-cols-[0.9fr_1.1fr]">
-          <Reveal>
-            <div className="relative mx-auto aspect-[4/5] max-w-md overflow-hidden rounded-[2rem] shadow-[0_40px_80px_-40px_rgba(11,47,76,0.6)]">
-              <Image src="/images/founder.jpg" alt={`${site.founder}, founder`} fill sizes="450px" className="object-cover object-top" priority />
-            </div>
-          </Reveal>
-          <div>
-            <SectionHeading align="left" eyebrow="Meet our founder" title={site.founder} />
-            <Reveal delay={0.1}>
-              <div className="prose-fc mt-6 text-[1.02rem]">
-                <p>
-                  Fiduciary Capital was founded in {site.founded} by {site.founder}, with the intention of providing professional financial services to clients in the various areas of finance.
-                  She holds a Bachelor of Engineering degree from Mumbai University and a post-graduation in Finance from Symbiosis International University.
-                </p>
-                <p>
-                  She worked in the banking industry for five years. Her first stint was with Axis Bank in the Treasury department, where she handled multiple forex deals such as capital account transactions (FDI, ODI and more) and current account transactions. She later handled forex deals for large corporates at IndusInd Bank.
-                </p>
-                <p>
-                  Today she runs her own financial consultancy and spearheads risk management, tax planning, loans, fund raising, private equity and more, always with the client&apos;s interest at the centre.
-                </p>
-              </div>
-            </Reveal>
+      <PageIntro title="About" accent="Fiduciary Capital" text={`Founded in ${site.founded} to give clients professional financial services across every area of their money.`} />
+      <section className="wrap band grid gap-x-20 gap-y-14 lg:grid-cols-[auto_1fr]">
+        <div className="lg:sticky lg:top-32 lg:self-start"><FounderPhoto priority /></div>
+        <div>
+          <h2 className="title-lg">Aishwarya Ravindra Mohol</h2>
+          <p className="lead mt-2">Founder</p>
+          <p className="mt-8 max-w-[56ch] text-xl leading-relaxed">Aishwarya spent five years in banking before starting Fiduciary Capital. Today she works directly with the individuals and families who invest through it.</p>
+          <ol className="mt-12 border-l-2 border-mint-strong">
+            {path.map(([title, text]) => (
+              <li key={title} className="reveal relative pb-10 pl-8 last:pb-0">
+                <span aria-hidden className="absolute top-2 -left-[9px] size-4 rounded-full border-4 border-page bg-leaf" />
+                <h3 className="title-md">{title}</h3>
+                <p className="mt-1.5 max-w-[52ch] text-muted">{text}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+      <section className="bg-mint">
+        <div className="wrap band">
+          <h2 className="title-lg reveal max-w-[24ch]">How we are registered, and <Accent>how we are paid</Accent></h2>
+          <div className="mt-8 grid gap-x-16 gap-y-6 text-lg md:grid-cols-2">
+            <p>We are an AMFI-registered mutual fund distributor and SIF distributor ({site.registrations.arn}), and an APMI-registered PMS distributor ({site.registrations.aprn}).</p>
+            <p>As a distributor we earn commission from fund houses, which is disclosed in scheme documents. Online investing runs on the FundzBazar platform from Prudent Corporate Advisory Services.</p>
           </div>
         </div>
-
-        <div className="mt-20 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          {journey.map((j, i) => (
-            <Reveal key={j.title} delay={i * 0.1}>
-              <SpotlightCard className="h-full p-6">
-                <span className="text-muted text-xs font-bold">0{i + 1}</span>
-                <j.icon className="mt-4 size-8 text-brand-500 dark:text-peacock-300" strokeWidth={1.6} />
-                <h3 className="mt-5 font-semibold">{j.title}</h3>
-                <p className="text-muted mt-2 text-sm leading-relaxed">{j.text}</p>
-              </SpotlightCard>
-            </Reveal>
-          ))}
-        </div>
       </section>
-
-      <section className="container-x pb-10">
-        <div className="grid gap-5 md:grid-cols-2">
-          <Reveal>
-            <div className="h-full rounded-[2rem] bg-gradient-to-br from-brand-500 to-brand-700 p-8 text-white md:p-10">
-              <p className="text-xs font-bold tracking-widest text-white/70 uppercase">Our mission</p>
-              <p className="mt-4 font-display text-2xl leading-snug md:text-3xl">To help every family invest with purpose, understand their money and reach their goals with confidence.</p>
-            </div>
-          </Reveal>
-          <Reveal delay={0.1}>
-            <div className="h-full rounded-[2rem] bg-gradient-to-br from-peacock-400 to-peacock-600 p-8 text-white md:p-10">
-              <p className="text-xs font-bold tracking-widest text-white/70 uppercase">Our promise</p>
-              <p className="mt-4 font-display text-2xl leading-snug md:text-3xl">Fiduciary means acting in your best interest. That is not just our name, it is how we work every day.</p>
-            </div>
-          </Reveal>
-        </div>
+      <section className="wrap band">
+        <h2 className="title-lg reveal mb-12">How we <Accent>work with you</Accent></h2>
+        <ProcessStory />
       </section>
-
-      <WhyUs />
-      <Process />
-      <Achievements />
-      <CtaBand />
+      <Closing title={<>Meet us in Vasai, <Accent plain>or on a call.</Accent></>} text={`${site.address.line1}, ${site.address.line2}.`} href="/contact" cta="Request a call" />
     </>
   );
 }

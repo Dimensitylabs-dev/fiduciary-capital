@@ -29,6 +29,7 @@ export async function POST(req: Request) {
   const email = get("email", 120);
   const interest = get("interest", 60);
   const message = get("message", 2000);
+  const plan = get("plan", 600);
   if (name.length < 2 || !/^[0-9+\-\s]{10,15}$/.test(phone)) {
     return NextResponse.json({ error: "Please enter your name and a valid phone number." }, { status: 400 });
   }
@@ -44,7 +45,7 @@ export async function POST(req: Request) {
 
   const port = Number(SMTP_PORT || 465);
   const transport = nodemailer.createTransport({ host: SMTP_HOST, port, secure: port === 465, auth: { user: SMTP_USER, pass: SMTP_PASS } });
-  const rows = [["Name", name], ["Phone", phone], ["Email", email || "-"], ["Interested in", interest || "-"], ["Message", message || "-"]];
+  const rows = [["Name", name], ["Phone", phone], ["Email", email || "-"], ["Interested in", interest || "-"], ["Message", message || "-"], ...(plan ? [["Plan from website", plan]] : [])];
 
   try {
     await transport.sendMail({
@@ -53,7 +54,7 @@ export async function POST(req: Request) {
       replyTo: email || undefined,
       subject: `New enquiry: ${name} (${interest || "General"})`,
       text: rows.map(([k, v]) => `${k}: ${v}`).join("\n"),
-      html: `<h2 style="font-family:sans-serif;color:#0b7fc4">New website enquiry</h2><table style="font-family:sans-serif;font-size:14px;border-collapse:collapse">${rows
+      html: `<h2 style="font-family:sans-serif;color:#0078bc">New website enquiry</h2><table style="font-family:sans-serif;font-size:14px;border-collapse:collapse">${rows
         .map(([k, v]) => `<tr><td style="padding:6px 16px 6px 0;color:#566476;vertical-align:top"><b>${k}</b></td><td style="padding:6px 0;white-space:pre-wrap">${esc(v)}</td></tr>`)
         .join("")}</table>`,
     });

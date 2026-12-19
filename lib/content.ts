@@ -23,8 +23,8 @@ export const services: Offering[] = [
   {
     slug: "portfolio-guidance",
     title: "Portfolio Guidance",
-    short: "Regular reviews and rebalancing so your money keeps working as markets and goals change.",
-    headline: "Portfolio Review and Investment Guidance",
+    short: "Regular reviews and rebalancing as markets and goals change.",
+    headline: "Portfolio review and investment guidance",
     intro:
       "Investing is not a one-time activity, it is an ongoing journey. As markets change, goals evolve and new opportunities arise, your portfolio must adapt too. Regular reviews and expert guidance keep your money working efficiently and your goals within reach.",
     icon: "compass",
@@ -51,8 +51,8 @@ export const services: Offering[] = [
   {
     slug: "insurance-services",
     title: "Insurance Services",
-    short: "The right cover, at the right time, in the right proportion for your family and assets.",
-    headline: "Insurance Services and Guidance",
+    short: "The right cover, in the right proportion, for your family.",
+    headline: "The right cover for your family, health and assets",
     intro:
       "Insurance policies safeguard different parts of your life, from your income and health to your property and business. The key is not just buying any policy, but buying the right one, at the right time and in the right proportion, aligned to your goals, income and responsibilities.",
     icon: "shield",
@@ -78,13 +78,13 @@ export const services: Offering[] = [
       },
     ],
     closing: "Protect today, prosper tomorrow.",
-    keywords: ["insurance advisor Vasai", "term insurance", "health insurance planning"],
+    keywords: ["insurance planning Vasai", "term insurance", "health insurance planning"],
   },
   {
     slug: "tax-optimization",
     title: "Tax Optimization",
-    short: "Tax planning that is part of your financial plan, not a rush at the end of March.",
-    headline: "Optimize Taxes, Maximize Wealth",
+    short: "Part of your financial plan, not a rush at the end of March.",
+    headline: "Optimize taxes, maximize wealth",
     intro:
       "Tax planning means growing your wealth and protecting your health, life and assets while making full use of the provisions in our tax laws. It should never be done in isolation. Saving tax just to use up a section often leads to poor financial decisions, so we always link tax planning to your overall financial plan.",
     icon: "receipt",
@@ -112,7 +112,7 @@ export const services: Offering[] = [
   {
     slug: "digital-investment",
     title: "Digital Investment",
-    short: "Invest, track and transact anytime from your phone, with an advisor one call away.",
+    short: "Invest and track from your phone, with a person one call away.",
     headline: "The world has gone digital, and so has investing",
     intro:
       "Gone are the days of long forms, paperwork and waiting for confirmations. Today you can explore, invest and track your entire portfolio anytime, anywhere, in a few clicks. We bring you the power of digital investing through FundzBazar, a one-stop online platform built to make investing effortless, transparent and convenient.",
@@ -138,13 +138,13 @@ export const services: Offering[] = [
         ],
       },
     ],
-    closing: "The convenience of digital, with the confidence of a personal advisor.",
+    closing: "The convenience of digital, with the confidence of a person you know.",
     keywords: ["online mutual fund investment", "SIP online", "digital investing"],
   },
   {
     slug: "goal-based-investment",
     title: "Goal-Based Investment",
-    short: "Every rupee linked to a dream: a home, your child's education, a calm retirement.",
+    short: "A home, your child's education, a calm retirement.",
     headline: "Invest with purpose, achieve with confidence",
     intro:
       "Every financial journey begins with a dream: a new home, your child's education, a comfortable retirement or a luxurious vacation. Dreams do not come true by chance. They need a clear plan, the right investments and time. Instead of chasing returns, we link every rupee you invest to a goal that matters to you.",
@@ -177,7 +177,7 @@ export const services: Offering[] = [
   {
     slug: "investor-education",
     title: "Investor Education",
-    short: "Workshops, webinars and plain-language insights. An informed investor is a confident one.",
+    short: "Workshops, webinars and plain-language insights.",
     headline: "Empowering investors through knowledge",
     intro:
       "Our mission is not just to help clients invest, but to help them understand their investments. Financial markets can seem complex and intimidating. Through continuous education, regular interaction and easy-to-understand insights, we simplify finance so you can invest wisely and confidently.",
@@ -198,7 +198,7 @@ export const services: Offering[] = [
           { title: "Investor awareness programmes", text: "Workshops and seminars for individuals, families and groups." },
           { title: "Training sessions and webinars", text: "Online and offline sessions on market trends, tax, retirement and goal planning." },
           { title: "Monthly market insights", text: "Easy-to-read updates on fund launches, market movements and opportunities." },
-          { title: "One-on-one advisory sessions", text: "We explain product suitability, performance and long-term strategy for you personally." },
+          { title: "One-on-one sessions", text: "We explain product suitability, performance and long-term strategy for you personally." },
         ],
       },
     ],
@@ -269,7 +269,7 @@ export const products: Offering[] = [
       },
     ],
     closing: "Compare, choose and buy life, health and general insurance with expert guidance.",
-    keywords: ["life insurance", "health insurance", "insurance advisor"],
+    keywords: ["life insurance", "health insurance", "insurance planning"],
   },
   {
     slug: "pms-aif",
@@ -292,7 +292,15 @@ export const products: Offering[] = [
       {
         heading: "Understanding AIFs",
         body:
-          "AIFs are privately pooled vehicles that invest in non-traditional assets. They suit investors seeking diversification and return potential beyond traditional asset classes, and are governed by the SEBI (Alternative Investment Funds) Regulations.",
+          "AIFs are privately pooled vehicles that invest in non-traditional assets. They suit investors seeking diversification and return potential beyond traditional asset classes, and are governed by the SEBI (Alternative Investment Funds) Regulations, 2012.",
+      },
+      {
+        heading: "The three AIF categories",
+        points: [
+          { title: "Category I", text: "Invests in start-ups, small and medium enterprises, infrastructure and socially beneficial sectors." },
+          { title: "Category II", text: "Includes private equity and debt funds that do not use leverage except for operational purposes." },
+          { title: "Category III", text: "Uses complex or hedge strategies, which can include short-term trading." },
+        ],
       },
     ],
     closing: "Sophisticated strategies, explained simply and matched carefully to your profile.",
@@ -332,7 +340,7 @@ export const products: Offering[] = [
     slug: "fixed-deposit",
     title: "Fixed Deposit",
     short: "Predictable interest from trusted issuers, with flexible tenures and payouts.",
-    headline: "A safe and simple way to grow your money",
+    headline: "A simple way to earn predictable interest",
     intro:
       "A Fixed Deposit lets you invest a lump sum for a fixed period at a predetermined interest rate. At maturity you receive your principal with predictable interest, whether you are saving for short-term needs or long-term security.",
     icon: "landmark",
@@ -358,15 +366,15 @@ export const products: Offering[] = [
       },
     ],
     closing: "Let your money grow steadily with predictable returns.",
-    keywords: ["corporate fixed deposit", "FD rates", "safe investment"],
+    keywords: ["corporate fixed deposit", "FD rates", "fixed income"],
   },
   {
     slug: "bonds",
     title: "Bonds",
-    short: "Steady income and secure growth from government and corporate bonds.",
+    short: "Steady income from government and corporate bonds.",
     headline: "Bonds: steady income, secure growth",
     intro:
-      "A bond is a fixed-income investment where you lend money to a government, corporate or financial institution for a set period at a set interest rate. You receive regular interest and your principal back at maturity, making bonds a reliable way to earn stable returns and balance your portfolio.",
+      "A bond is a fixed-income investment where you lend money to a government, corporate or financial institution for a set period at a set interest rate. You receive regular interest and your principal back at maturity, which can add steady income and balance to a portfolio.",
     icon: "scroll",
     sections: [
       {
@@ -384,12 +392,12 @@ export const products: Offering[] = [
         points: [
           { title: "Choose the type", text: "Government, corporate, tax-free or Sovereign Gold Bonds." },
           { title: "Check tenure and yield", text: "Understand maturity, coupon and yield." },
-          { title: "Invest", text: "Through our platform or with an advisor's help." },
+          { title: "Invest", text: "Through our platform or with our help." },
           { title: "Earn regular interest", text: "Receive payouts as scheduled and your principal at maturity." },
         ],
       },
     ],
-    closing: "Simple, safe and strategic fixed-income investing.",
+    closing: "Simple, regular fixed-income investing.",
     keywords: ["bonds investment India", "government bonds", "sovereign gold bonds"],
   },
   {
@@ -446,41 +454,37 @@ export const products: Offering[] = [
   },
 ];
 
-export const strengths = [
-  { label: "Investment process", value: 85 },
-  { label: "Investment consulting", value: 95 },
-  { label: "Portfolio performance", value: 90 },
-];
-
 export const process = [
   { step: "01", title: "Collect data", text: "Your risk profile, past investments, preferences and concerns are all considered." },
   { step: "02", title: "Build the portfolio", text: "Schemes are chosen from the data we collect, guided by sound asset allocation." },
   { step: "03", title: "Review regularly", text: "Review frequency and timing are set to suit your portfolio's structure and goals." },
 ];
 
-export type Testimonial = { quote: string; name: string; detail: string; anonymous?: boolean };
+export type Testimonial = { quote: string; name: string; detail: string; anonymous?: boolean; featured?: boolean };
 
-// Sample testimonials for presentation. Replace with real, consented client feedback before launch.
+// These quotes are samples. Replace them with real, consented client feedback, then set this to false.
+// While it is true, every quote on the site carries a small "Sample" label.
+export const testimonialsAreSamples = true;
+
 export const testimonials: Testimonial[] = [
-  { quote: "Aishwarya explained every fund in simple words before we invested. For the first time we actually understand our own portfolio.", name: "Priya & Rohan D.", detail: "Investing since 2021 · Vasai" },
-  { quote: "They planned our daughter's education fund step by step. The yearly reviews keep us confident we are on track.", name: "Sandeep K.", detail: "Parent · Virar" },
-  { quote: "Very prompt service. Any question on WhatsApp gets a clear answer the same day.", name: "Verified investor", detail: "Retired teacher · Nalasopara", anonymous: true },
-  { quote: "I started a small SIP during my first job. The discipline they helped me build has made all the difference.", name: "Neha S.", detail: "IT professional · Mumbai" },
-  { quote: "They reviewed our insurance and found we were paying for overlapping policies. Honest advice, not sales.", name: "Ramesh & Anita P.", detail: "Business owners · Vasai" },
-  { quote: "Retirement planning felt overwhelming. Now I have a clear SWP plan for a steady monthly income.", name: "Verified investor", detail: "Retired banker · Thane", anonymous: true },
+  { quote: "Aishwarya explained every fund in simple words before we invested. For the first time we actually understand our own portfolio.", name: "Priya & Rohan D.", detail: "Investing since 2021, Vasai", featured: true },
+  { quote: "They planned our daughter's education fund step by step. The yearly reviews keep us confident we are on track.", name: "Sandeep K.", detail: "Parent, Virar", featured: true },
+  { quote: "Very prompt service. Any question on WhatsApp gets a clear answer the same day.", name: "Verified investor", detail: "Retired teacher, Nalasopara", anonymous: true },
+  { quote: "I started a small SIP during my first job. The discipline they helped me build has made all the difference.", name: "Neha S.", detail: "IT professional, Mumbai" },
+  { quote: "They reviewed our insurance and found we were paying for overlapping policies. Honest advice, not sales.", name: "Ramesh & Anita P.", detail: "Business owners, Vasai", featured: true },
+  { quote: "Retirement planning felt overwhelming. Now I have a clear SWP plan for a steady monthly income.", name: "Verified investor", detail: "Retired banker, Thane", anonymous: true },
   { quote: "The investor awareness session at our society was eye-opening. Several of our members started SIPs after it.", name: "Housing society committee", detail: "Vasai West" },
-  { quote: "Professional, transparent and always available. Exactly what you want from someone handling your family's money.", name: "Vikram J.", detail: "Doctor · Palghar" },
+  { quote: "Professional, transparent and always available. Exactly what you want from someone handling your family's money.", name: "Vikram J.", detail: "Doctor, Palghar" },
 ];
 
-export type Achievement = { year: string; title: string; text: string; icon: "award" | "users" | "badge" | "mic" | "rocket" | "star" };
+export type Achievement = { mark: string; title: string; text: string };
 
 export const achievements: Achievement[] = [
-  { year: "2020", title: "Fiduciary Capital founded", text: "Started with one idea: professional, honest financial guidance for every family.", icon: "rocket" },
-  { year: "ARN", title: "AMFI-registered distributor", text: "Registered mutual fund distributor, ARN-175518.", icon: "badge" },
-  { year: "APMI", title: "Registered PMS distributor", text: "APMI registration APRN06572 for portfolio management services.", icon: "award" },
-  { year: "500+", title: "Investors served", text: "Families, professionals and business owners who trust us with their goals.", icon: "users" },
-  { year: "Events", title: "Investor awareness programmes", text: "Workshops and seminars run with leading fund houses for the community.", icon: "mic" },
-  { year: "SIF", title: "Specialized Investment Fund distributor", text: "Among the first to offer SEBI's new SIF category to clients.", icon: "star" },
+  { mark: "2020", title: "Founded in Vasai", text: "Aishwarya Ravindra Mohol starts Fiduciary Capital after five years in banking." },
+  { mark: "500+", title: "Investors served", text: "Individuals and families who invest towards their goals with us." },
+  { mark: "ARN-175518", title: "AMFI registration", text: "Registered distributor of mutual funds and Specialized Investment Funds." },
+  { mark: "APRN06572", title: "APMI registration", text: "Registered distributor of portfolio management services." },
+  { mark: "On stage", title: "Investor awareness programmes", text: "Seminars, training sessions and meetings with fund houses." },
 ];
 
 export const gallery = [
@@ -492,11 +496,10 @@ export const gallery = [
 ];
 
 export const faqs = [
-  { q: "What is the minimum amount to start a SIP?", a: "Many mutual fund schemes accept SIPs from as little as ₹500 a month. We help you pick an amount that fits your budget and goals, and you can step it up as your income grows." },
-  { q: "Do I need to visit your office to invest?", a: "No. Onboarding, KYC and investing can be done fully online, and you can track everything on your phone. We are always happy to meet in person in Vasai if you prefer." },
-  { q: "How often will my portfolio be reviewed?", a: "We agree a review schedule with you, usually every six or twelve months, and reach out sooner if markets or your life circumstances change significantly." },
-  { q: "Are mutual funds safe?", a: "Mutual funds are regulated by SEBI, but they are subject to market risks. We match funds to your risk profile and time horizon, and diversify to manage risk." },
-  { q: "How are you paid?", a: "As an AMFI-registered distributor we receive commission from fund houses, which is disclosed in scheme documents. There is no separate fee for our guidance on mutual funds." },
+  { q: "What is the minimum amount to start a SIP?", a: "Many mutual fund schemes accept SIPs from as little as ₹500 a month. We help you pick an amount that fits your budget, and you can step it up as your income grows." },
+  { q: "Do I need to visit your office to invest?", a: "No. Onboarding, KYC and investing can be done fully online. We are happy to meet in Vasai if you prefer." },
+  { q: "Are mutual funds safe?", a: "They are regulated by SEBI, but subject to market risks. We match funds to your risk profile and time horizon, and diversify to manage risk." },
+  { q: "How are you paid?", a: "As an AMFI-registered distributor we receive commission from fund houses, which is disclosed in scheme documents." },
 ];
 
 export const insights = [
@@ -545,4 +548,20 @@ export const insights = [
       "Speak to us to design a withdrawal strategy matched to your expenses and risk comfort.",
     ],
   },
+];
+
+/** Groups used to filter the product list. */
+export const productGroups = [
+  { id: "grow", label: "Grow wealth", slugs: ["mutual-funds", "direct-equity", "smallcase", "sif", "pms-aif"] },
+  { id: "income", label: "Earn regular income", slugs: ["fixed-deposit", "bonds", "mutual-funds"] },
+  { id: "protect", label: "Protect family", slugs: ["insurance"] },
+  { id: "large", label: "Invest larger sums", slugs: ["sif", "pms-aif"] },
+] as const;
+
+/** Entry levels as published on fiduciarycapital.in. */
+export const entryLevels = [
+  { name: "Mutual funds", entry: 5000, entryText: "₹5,000", flexibility: "Moderate", investor: "Retail investors", href: "/products/mutual-funds" },
+  { name: "SIF", entry: 1000000, entryText: "₹10 lakh", flexibility: "High (long-short)", investor: "Informed, affluent investors", href: "/products/sif" },
+  { name: "PMS", entry: 5000000, entryText: "₹50 lakh", flexibility: "Very high", investor: "High net worth, customised", href: "/products/pms-aif" },
+  { name: "AIF", entry: 10000000, entryText: "₹1 crore", flexibility: "Very high", investor: "Institutions and high net worth", href: "/products/pms-aif" },
 ];

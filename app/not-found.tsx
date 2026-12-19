@@ -1,16 +1,14 @@
-import { Button } from "@/components/ui/Button";
-import { LogoMark } from "@/components/Logo";
+import { ButtonLink } from "@/components/ui/Button";
+
+import { Accent } from "@/components/ui/Accent";
+import { Backdrop } from "@/components/ui/Backdrop";
 
 export default function NotFound() {
   return (
-    <section className="container-x flex min-h-[70vh] flex-col items-center justify-center py-24 text-center">
-      <LogoMark size={96} className="animate-spin-slow" />
-      <p className="text-gradient mt-8 font-display text-7xl font-semibold">404</p>
-      <h1 className="mt-4 text-2xl font-semibold">This page took a different route.</h1>
-      <p className="text-muted mt-2">The page you are looking for has moved or no longer exists.</p>
-      <div className="mt-8">
-        <Button href="/">Back to home</Button>
-      </div>
-    </section>
+    <section className="relative overflow-clip"><Backdrop /><div className="wrap relative flex min-h-[65vh] flex-col items-start justify-center py-20">
+      <h1 className="title-xl max-w-[14ch]">This page does <Accent>not exist</Accent></h1>
+      <p className="lead mt-5 max-w-[46ch]">The address may have changed. Try the home page, or start a plan.</p>
+      <div className="mt-8 flex flex-wrap gap-3"><ButtonLink href="/">Go to home</ButtonLink><ButtonLink href="/plan" variant="quiet">Plan a goal</ButtonLink></div>
+    </div></section>
   );
 }
