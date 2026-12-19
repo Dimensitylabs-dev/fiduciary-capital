@@ -21,17 +21,17 @@ export function OfferingPage({ item, all, kind }: { item: Offering; all: Offerin
       >
         <div className="flex flex-wrap gap-3">
           <Button href="/contact">Speak to an advisor</Button>
-          <Button href="/calculators" variant="ghost" arrow={false}>Plan with calculators</Button>
+          <Button href="/calculators" variant="ghostOnDark" arrow={false}>Plan with calculators</Button>
         </div>
       </PageHero>
 
-      <section className="container-x pb-10">
+      <section className="container-x py-16">
         <div className="grid gap-10 lg:grid-cols-[1fr_340px]">
           <div className="space-y-16">
-            {item.sections.map((s, si) => (
+            {item.sections.map((s) => (
               <div key={s.heading}>
                 <Reveal>
-                  <h2 className="font-display text-2xl font-semibold md:text-3xl">{s.heading}</h2>
+                  <h2 className="display text-2xl md:text-3xl">{s.heading}</h2>
                 </Reveal>
                 {s.body && (
                   <Reveal delay={0.1}>
@@ -43,14 +43,14 @@ export function OfferingPage({ item, all, kind }: { item: Offering; all: Offerin
                     {s.points.map((p, i) => (
                       <Reveal key={i} delay={(i % 4) * 0.07}>
                         {p.title ? (
-                          <SpotlightCard className="h-full p-6">
-                            <span className="text-xs font-bold text-brand-500/60 dark:text-peacock-300/60">{String(i + 1).padStart(2, "0")}</span>
+                          <SpotlightCard className="h-full">
+                            <span className="text-xs font-bold text-brand-500">{String(i + 1).padStart(2, "0")}</span>
                             <h3 className="mt-2 font-semibold">{p.title}</h3>
                             <p className="text-muted mt-2 text-sm leading-relaxed">{p.text}</p>
                           </SpotlightCard>
                         ) : (
-                          <div className="flex items-start gap-3 rounded-2xl border border-line bg-[var(--surface)] p-4">
-                            <CheckCircle2 className={`mt-0.5 size-5 shrink-0 ${si % 2 ? "text-brand-500" : "text-peacock-500"}`} />
+                          <div className="flex items-start gap-3 border-t border-line py-4">
+                            <CheckCircle2 className="mt-0.5 size-5 shrink-0 text-brand-500" />
                             <span>{p.text}</span>
                           </div>
                         )}
@@ -61,31 +61,28 @@ export function OfferingPage({ item, all, kind }: { item: Offering; all: Offerin
               </div>
             ))}
             <Reveal>
-              <p className="rounded-3xl border-l-4 border-peacock-400 bg-peacock-50 p-6 font-display text-xl italic dark:bg-peacock-500/10">{item.closing}</p>
+              <p className="display border-t border-line pt-8 text-2xl text-brand-600 dark:text-brand-300">{item.closing}</p>
             </Reveal>
           </div>
 
           <aside className="lg:sticky lg:top-28 lg:self-start">
-            <div className="noise relative overflow-hidden rounded-[1.75rem] bg-gradient-to-br from-brand-600 to-brand-900 p-7 text-white">
-              <div className="pointer-events-none absolute -top-10 -right-10 size-40 rounded-full bg-peacock-400/40 blur-3xl" />
-              <span className="relative grid size-14 place-items-center rounded-2xl bg-white/15">
-                <Icon name={item.icon} className="size-7" />
-              </span>
-              <h3 className="relative mt-5 text-xl font-semibold">Not sure where to start?</h3>
-              <p className="relative mt-2 text-sm text-white/75">A 20-minute call is enough to understand your goals and suggest a clear next step.</p>
-              <a href={site.phoneHref} className="relative mt-6 flex items-center justify-center gap-2 rounded-full bg-white py-3 text-sm font-semibold text-brand-800 transition-colors hover:bg-peacock-50">
+            <div className="border-t border-line pt-6">
+              <Icon name={item.icon} className="size-8 text-brand-500" />
+              <h3 className="display mt-5 text-3xl">Not sure where to start?</h3>
+              <p className="text-muted mt-3 text-sm leading-relaxed">A 20-minute call is enough to understand your goals and suggest a clear next step.</p>
+              <a href={site.phoneHref} className="mt-6 flex items-center gap-2 text-lg font-semibold text-brand-500">
                 <Phone className="size-4" /> {site.phone}
               </a>
-              <a href={site.whatsapp} target="_blank" rel="noopener noreferrer" className="relative mt-3 flex items-center justify-center rounded-full border border-white/30 py-3 text-sm font-semibold transition-colors hover:bg-white/10">
+              <a href={site.whatsapp} target="_blank" rel="noopener noreferrer" className="mt-3 inline-flex text-sm font-semibold hover:text-brand-500">
                 WhatsApp us
               </a>
             </div>
-            <nav aria-label={`Other ${kind}`} className="surface mt-5 rounded-[1.75rem] p-3">
-              <p className="text-muted px-3 pt-2 pb-3 text-xs font-bold tracking-wider uppercase">More {kind}</p>
+            <nav aria-label={`Other ${kind}`} className="mt-8">
+              <p className="text-muted pb-3 text-xs font-bold tracking-wider uppercase">More {kind}</p>
               {others.map((o) => (
-                <Link key={o.slug} href={`/${kind}/${o.slug}`} className="group flex items-center justify-between rounded-xl px-3 py-2.5 text-sm font-medium transition-colors hover:bg-brand-50 dark:hover:bg-white/5">
+                <Link key={o.slug} href={`/${kind}/${o.slug}`} className="group flex items-center justify-between border-t border-line py-3 text-sm font-medium transition-colors hover:text-brand-500">
                   <span className="flex items-center gap-2.5">
-                    <Icon name={o.icon} className="size-4 text-brand-500 dark:text-peacock-300" />
+                    <Icon name={o.icon} className="size-4 text-brand-500" />
                     {o.title}
                   </span>
                   <ArrowUpRight className="size-4 opacity-0 transition-all group-hover:opacity-100" />

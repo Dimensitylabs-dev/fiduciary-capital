@@ -1,10 +1,8 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { Briefcase, GraduationCap, Landmark, LineChart } from "lucide-react";
 import { PageHero } from "@/components/PageHero";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { SpotlightCard } from "@/components/ui/SpotlightCard";
 import { WhyUs, Process } from "@/components/home/Sections";
 import { Achievements } from "@/components/Achievements";
 import { CtaBand } from "@/components/CtaBand";
@@ -17,10 +15,10 @@ export const metadata: Metadata = {
 };
 
 const journey = [
-  { icon: GraduationCap, title: "Engineering & finance", text: "Bachelor of Engineering from Mumbai University and a post-graduation in Finance from Symbiosis International University." },
-  { icon: Landmark, title: "Treasury at Axis Bank", text: "Handled capital account transactions such as FDI and ODI, and current account deals, inward and outward." },
-  { icon: LineChart, title: "Corporate forex at IndusInd", text: "Managed forex deals for large corporates, building deep expertise in markets and risk." },
-  { icon: Briefcase, title: "Fiduciary Capital", text: "Founded in 2020 to offer risk management, tax planning, investments, loans, fund raising and private equity advice." },
+  { title: "Engineering & finance", text: "Bachelor of Engineering from Mumbai University and a post-graduation in Finance from Symbiosis International University." },
+  { title: "Treasury at Axis Bank", text: "Handled capital account transactions such as FDI and ODI, and current account deals, inward and outward." },
+  { title: "Corporate forex at IndusInd", text: "Managed forex deals for large corporates, building deep expertise in markets and risk." },
+  { title: "Fiduciary Capital", text: "Founded in 2020 to offer risk management, tax planning, investments, loans, fund raising and private equity advice." },
 ];
 
 export default function AboutPage() {
@@ -37,8 +35,8 @@ export default function AboutPage() {
       <section className="container-x py-20 md:py-28">
         <div className="grid items-center gap-14 lg:grid-cols-[0.9fr_1.1fr]">
           <Reveal>
-            <div className="relative mx-auto aspect-[4/5] max-w-md overflow-hidden rounded-[2rem] shadow-[0_40px_80px_-40px_rgba(11,47,76,0.6)]">
-              <Image src="/images/founder.jpg" alt={`${site.founder}, founder`} fill sizes="450px" className="object-cover object-top" priority />
+            <div className="relative mx-auto aspect-[4/5] max-w-md overflow-hidden">
+              <Image src="/images/founder.jpg" alt={`${site.founder}, founder`} fill sizes="450px" className="object-cover object-top" preload />
             </div>
           </Reveal>
           <div>
@@ -60,33 +58,29 @@ export default function AboutPage() {
           </div>
         </div>
 
-        <div className="mt-20 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-20">
           {journey.map((j, i) => (
-            <Reveal key={j.title} delay={i * 0.1}>
-              <SpotlightCard className="h-full p-6">
-                <span className="text-muted text-xs font-bold">0{i + 1}</span>
-                <j.icon className="mt-4 size-8 text-brand-500 dark:text-peacock-300" strokeWidth={1.6} />
-                <h3 className="mt-5 font-semibold">{j.title}</h3>
-                <p className="text-muted mt-2 text-sm leading-relaxed">{j.text}</p>
-              </SpotlightCard>
+            <Reveal key={j.title} delay={i * 0.08}>
+              <div className="grid gap-4 border-t border-line py-8 md:grid-cols-[80px_1fr_1.4fr] md:items-start">
+                <span className="display text-2xl text-brand-500">0{i + 1}</span>
+                <h3 className="display text-2xl">{j.title}</h3>
+                <p className="text-muted leading-relaxed">{j.text}</p>
+              </div>
             </Reveal>
           ))}
+          <div className="border-t border-line" />
         </div>
       </section>
 
-      <section className="container-x pb-10">
-        <div className="grid gap-5 md:grid-cols-2">
+      <section className="bg-[#06141d] py-20 text-white md:py-28">
+        <div className="container-x grid gap-12 md:grid-cols-2">
           <Reveal>
-            <div className="h-full rounded-[2rem] bg-gradient-to-br from-brand-500 to-brand-700 p-8 text-white md:p-10">
-              <p className="text-xs font-bold tracking-widest text-white/70 uppercase">Our mission</p>
-              <p className="mt-4 font-display text-2xl leading-snug md:text-3xl">To help every family invest with purpose, understand their money and reach their goals with confidence.</p>
-            </div>
+            <p className="text-xs font-bold tracking-widest text-brand-300 uppercase">Our mission</p>
+            <p className="display mt-4 text-3xl leading-tight md:text-4xl">To help every family invest with purpose, understand their money and reach their goals with confidence.</p>
           </Reveal>
           <Reveal delay={0.1}>
-            <div className="h-full rounded-[2rem] bg-gradient-to-br from-peacock-400 to-peacock-600 p-8 text-white md:p-10">
-              <p className="text-xs font-bold tracking-widest text-white/70 uppercase">Our promise</p>
-              <p className="mt-4 font-display text-2xl leading-snug md:text-3xl">Fiduciary means acting in your best interest. That is not just our name, it is how we work every day.</p>
-            </div>
+            <p className="text-xs font-bold tracking-widest text-saffron-300 uppercase">Our promise</p>
+            <p className="display mt-4 text-3xl leading-tight md:text-4xl">Fiduciary means acting in your best interest. That is not just our name, it is how we work every day.</p>
           </Reveal>
         </div>
       </section>

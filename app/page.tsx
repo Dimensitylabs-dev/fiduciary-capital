@@ -1,5 +1,5 @@
 import { Hero } from "@/components/home/Hero";
-import { AboutIntro, Faq, Process, ProductTicker, ServicesGrid, WhyUs } from "@/components/home/Sections";
+import { AboutIntro, Faq, PhotoBand, Process, ProductTicker, ServicesGrid, WhyUs } from "@/components/home/Sections";
 import { Achievements } from "@/components/Achievements";
 import { Testimonials } from "@/components/Testimonials";
 import { Gallery } from "@/components/Gallery";
@@ -15,23 +15,26 @@ export default function HomePage() {
       <ProductTicker />
       <AboutIntro />
       <ServicesGrid />
+      <PhotoBand />
       <WhyUs />
       <Process />
 
       <section id="calculators" className="container-x py-24 md:py-32">
-        <SectionHeading eyebrow="Plan your dreams" title="Goal calculators that" accent="come alive" text="Move the sliders and watch your plan take shape, from your first SIP to the car, home or retirement you are dreaming of." />
+        <SectionHeading align="left" eyebrow="Plan your dreams" title="Put a number" accent="on the goal." text="Move the sliders and see the SIP a family goal needs, from a first investment to a home, education or retirement." />
         <div className="mt-12">
           <Calculators initial="car" compact />
         </div>
-        <div className="mt-10 flex justify-center">
+        <div className="mt-10">
           <Button href="/calculators" variant="ghost">Open all calculators</Button>
         </div>
       </section>
 
       <Achievements />
 
-      <section className="container-x pb-8">
-        <SectionHeading eyebrow="Gallery" title="Moments from" accent="our journey" text="Investor awareness programmes, seminars and meetings with India's leading fund houses." />
+      <section className="pt-8 pb-4">
+        <div className="container-x">
+          <SectionHeading align="left" eyebrow="Image gallery" title="From the room," accent="not a stock photo." text="Investor awareness programmes, seminars and meetings with fund houses." />
+        </div>
         <div className="mt-12">
           <Gallery />
         </div>

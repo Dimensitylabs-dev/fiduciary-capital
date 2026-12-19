@@ -15,21 +15,21 @@ export function SectionHeading({
 }) {
   const center = align === "center";
   return (
-    <div className={center ? "mx-auto max-w-2xl text-center" : "max-w-2xl"}>
+    <div className={center ? "mx-auto max-w-3xl text-center" : "max-w-3xl"}>
       <Reveal>
-        <span className="eyebrow">{eyebrow}</span>
+        <span className={`eyebrow ${center ? "justify-center" : ""}`}>{eyebrow}</span>
       </Reveal>
-      <h2 className="mt-4 font-display text-3xl leading-[1.1] font-semibold tracking-tight sm:text-4xl md:text-[2.9rem]">
+      <h2 className="display mt-5 text-4xl leading-[0.98] sm:text-5xl md:text-[3.6rem]">
         <WordReveal text={title} />
         {accent && (
           <>
             {" "}
-            <WordReveal text={accent} className="text-gradient italic" delay={0.15} />
+            <WordReveal text={accent} className="text-brand-500" delay={0.12} />
           </>
         )}
       </h2>
       {text && (
-        <Reveal delay={0.15}>
+        <Reveal delay={0.12}>
           <p className="text-muted mt-5 text-base leading-relaxed md:text-lg">{text}</p>
         </Reveal>
       )}

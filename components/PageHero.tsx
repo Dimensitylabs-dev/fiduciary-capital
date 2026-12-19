@@ -1,7 +1,6 @@
 "use client";
 
 import Link from "next/link";
-import Image from "next/image";
 import { motion } from "motion/react";
 import { ChevronRight } from "lucide-react";
 import type { ReactNode } from "react";
@@ -24,41 +23,27 @@ export function PageHero({
   children?: ReactNode;
 }) {
   return (
-    <section className="relative -mt-[80px] overflow-hidden pt-[80px]">
-      <div className="grid-bg pointer-events-none absolute inset-0" />
-      <motion.div
-        className="pointer-events-none absolute -top-20 -left-20 size-[460px] rounded-full bg-brand-300/35 blur-[110px] dark:bg-brand-500/20"
-        animate={{ x: [0, 40, 0], y: [0, 30, 0] }}
-        transition={{ duration: 14, repeat: Infinity, ease: "easeInOut" }}
-      />
-      <motion.div
-        className="pointer-events-none absolute top-10 -right-24 size-[400px] rounded-full bg-peacock-200/50 blur-[110px] dark:bg-peacock-500/15"
-        animate={{ x: [0, -30, 0], y: [0, 40, 0] }}
-        transition={{ duration: 12, repeat: Infinity, ease: "easeInOut" }}
-      />
-      <Image src="/images/logo-mark.png" alt="" width={420} height={420} className="animate-spin-slow pointer-events-none absolute -right-24 top-10 opacity-[0.06] dark:hidden" />
-      <Image src="/images/logo-mark-dark.png" alt="" width={420} height={420} className="animate-spin-slow pointer-events-none absolute -right-24 top-10 hidden opacity-[0.06] dark:block" />
-
-      <div className="container-x relative pt-16 pb-16 md:pt-24 md:pb-24">
+    <section className="hero-dark relative overflow-hidden text-white">
+      <div className="container-x relative pt-14 pb-16 md:pt-20 md:pb-20">
         <motion.nav
           aria-label="Breadcrumb"
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, ease }}
-          className="text-muted flex flex-wrap items-center gap-1.5 text-sm"
+          className="flex flex-wrap items-center gap-1.5 text-sm text-white/50"
         >
-          <Link href="/" className="hover:text-brand-500">Home</Link>
+          <Link href="/" className="hover:text-brand-300">Home</Link>
           {crumbs.map((c) => (
             <span key={c.label} className="flex items-center gap-1.5">
               <ChevronRight className="size-3.5" />
-              {c.href ? <Link href={c.href} className="hover:text-brand-500">{c.label}</Link> : <span className="text-[var(--ink)]">{c.label}</span>}
+              {c.href ? <Link href={c.href} className="hover:text-brand-300">{c.label}</Link> : <span className="text-white">{c.label}</span>}
             </span>
           ))}
         </motion.nav>
-        <motion.span initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.05, ease }} className="eyebrow mt-8">
+        <motion.span initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.05, ease }} className="eyebrow mt-8 !text-brand-300">
           {eyebrow}
         </motion.span>
-        <h1 className="mt-4 max-w-4xl font-display text-4xl leading-[1.06] font-semibold tracking-tight md:text-6xl">
+        <h1 className="display mt-4 max-w-5xl text-4xl leading-[0.98] md:text-6xl">
           <span className="inline-block overflow-hidden pb-[0.1em] align-bottom">
             <motion.span className="inline-block" initial={{ y: "110%" }} animate={{ y: 0 }} transition={{ duration: 0.9, delay: 0.1, ease }}>
               {title}
@@ -68,7 +53,7 @@ export function PageHero({
             <>
               {" "}
               <span className="inline-block overflow-hidden pb-[0.12em] align-bottom">
-                <motion.span className="text-gradient inline-block italic" initial={{ y: "110%" }} animate={{ y: 0 }} transition={{ duration: 0.9, delay: 0.22, ease }}>
+                <motion.span className="inline-block text-brand-300" initial={{ y: "110%" }} animate={{ y: 0 }} transition={{ duration: 0.9, delay: 0.22, ease }}>
                   {accent}
                 </motion.span>
               </span>
@@ -76,7 +61,7 @@ export function PageHero({
           )}
         </h1>
         {text && (
-          <motion.p initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.35, ease }} className="text-muted mt-6 max-w-2xl text-lg leading-relaxed">
+          <motion.p initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.35, ease }} className="mt-6 max-w-2xl text-lg leading-relaxed text-white/65">
             {text}
           </motion.p>
         )}

@@ -18,14 +18,14 @@ type SceneDef = {
 };
 
 const scenes: Record<SceneKind, SceneDef> = {
-  car: { path: "M20 170 C 140 170, 180 150, 300 150 S 470 165, 540 140", token: Car, dest: Flag, sky: ["#e6f4fc", "#f5fbff"], skyDark: ["#0a1d30", "#071423"] },
-  vacation: { path: "M30 170 Q 300 -10 540 125", token: Plane, dest: Palmtree, rotate: true, sky: ["#d9f0fb", "#f1fbf9"], skyDark: ["#0a1d30", "#062022"] },
-  home: { path: "M20 175 C 150 172, 220 150, 320 120 S 480 85, 540 85", token: Building2, dest: Home, sky: ["#e8f3fb", "#f7fbfe"], skyDark: ["#0b1c2e", "#081523"] },
-  education: { path: "M20 175 L 120 175 L 120 145 L 230 145 L 230 115 L 340 115 L 340 85 L 450 85 L 450 70 L 540 70", token: GraduationCap, dest: Trophy, sky: ["#ecf5fd", "#f6fbff"], skyDark: ["#0b1c2e", "#081523"] },
-  wedding: { path: "M20 160 C 120 60, 200 200, 300 110 S 460 40, 540 100", token: Heart, dest: Gem, sky: ["#fdf0f4", "#f3f9fd"], skyDark: ["#1c1226", "#0a1726"] },
-  retirement: { path: "M20 90 C 160 100, 260 150, 380 160 S 500 170, 540 165", token: Sun, dest: Palmtree, sky: ["#fff1df", "#e3f5f9"], skyDark: ["#2a1a17", "#08202a"] },
-  sip: { path: "M20 180 C 200 178, 330 160, 420 120 S 510 85, 540 78", token: Sprout, dest: Trophy, sky: ["#eaf8f5", "#f4fafe"], skyDark: ["#07201f", "#081523"] },
-  custom: { path: "M20 170 C 160 170, 200 70, 320 100 S 480 140, 540 75", token: Target, dest: Flag, sky: ["#eaf3fb", "#f5fbfd"], skyDark: ["#0a1b2c", "#071423"] },
+  car: { path: "M20 170 C 140 170, 180 150, 300 150 S 470 165, 540 140", token: Car, dest: Flag, sky: ["#cfeaf6", "#eef7fb"], skyDark: ["#0b2433", "#07141d"] },
+  vacation: { path: "M30 170 Q 300 -10 540 125", token: Plane, dest: Palmtree, rotate: true, sky: ["#c5e7f4", "#eaf6fb"], skyDark: ["#0a2230", "#07141d"] },
+  home: { path: "M20 175 C 150 172, 220 150, 320 120 S 480 85, 540 85", token: Building2, dest: Home, sky: ["#d4eef8", "#f0f8fb"], skyDark: ["#0c2534", "#07141d"] },
+  education: { path: "M20 175 L 120 175 L 120 145 L 230 145 L 230 115 L 340 115 L 340 85 L 450 85 L 450 70 L 540 70", token: GraduationCap, dest: Trophy, sky: ["#d7f3ea", "#eef8f6"], skyDark: ["#0b2a28", "#07141d"] },
+  wedding: { path: "M20 160 C 120 60, 200 200, 300 110 S 460 40, 540 100", token: Heart, dest: Gem, sky: ["#d9e8fb", "#f1f6fd"], skyDark: ["#122033", "#07141d"] },
+  retirement: { path: "M20 90 C 160 100, 260 150, 380 160 S 500 170, 540 165", token: Sun, dest: Palmtree, sky: ["#d3eef4", "#f2faf8"], skyDark: ["#0d2a2a", "#07141d"] },
+  sip: { path: "M20 180 C 200 178, 330 160, 420 120 S 510 85, 540 78", token: Sprout, dest: Trophy, sky: ["#d4f3e8", "#eef9f5"], skyDark: ["#0b2a24", "#07141d"] },
+  custom: { path: "M20 170 C 160 170, 200 70, 320 100 S 480 140, 540 75", token: Target, dest: Flag, sky: ["#d5eef8", "#f1f8fb"], skyDark: ["#0b2433", "#07141d"] },
 };
 
 /**
@@ -70,7 +70,7 @@ export function GoalScene({ kind, years, goalLabel, replayKey }: { kind: SceneKi
   const markers = Math.min(Math.max(years, 1), 6);
 
   return (
-    <div className="relative overflow-hidden rounded-3xl border border-line">
+    <div className="relative overflow-hidden border border-line">
       <svg viewBox="0 0 580 220" className="block h-auto w-full" role="img" aria-label={`Animated journey towards your ${goalLabel}`}>
         <defs>
           <linearGradient id={`sky-${kind}`} x1="0" y1="0" x2="0" y2="1">
@@ -82,8 +82,8 @@ export function GoalScene({ kind, years, goalLabel, replayKey }: { kind: SceneKi
             <stop offset="1" stopColor={s.skyDark[1]} />
           </linearGradient>
           <linearGradient id={`trail-${kind}`} x1="0" y1="0" x2="1" y2="0">
-            <stop offset="0" stopColor="#0b7fc4" />
-            <stop offset="1" stopColor="#2fc0b0" />
+            <stop offset="0" stopColor="#0096d6" />
+            <stop offset="1" stopColor="#2ad89d" />
           </linearGradient>
         </defs>
         <rect width="580" height="220" fill={`url(#sky-${kind})`}/>
@@ -93,7 +93,7 @@ export function GoalScene({ kind, years, goalLabel, replayKey }: { kind: SceneKi
         {kind === "retirement" && (
           <>
             <motion.circle cx="470" cy="70" r="34" fill="#fbbf24" fillOpacity="0.35" animate={{ cy: [66, 74, 66] }} transition={{ duration: 6, repeat: Infinity }} />
-            <path d="M0 185 Q 145 170 290 185 T 580 185 V220 H0Z" fill="#2fc0b0" fillOpacity="0.25" />
+            <path d="M0 185 Q 145 170 290 185 T 580 185 V220 H0Z" fill="#2ad89d" fillOpacity="0.22" />
           </>
         )}
         {(kind === "vacation" || kind === "car" || kind === "retirement") &&
@@ -114,7 +114,7 @@ export function GoalScene({ kind, years, goalLabel, replayKey }: { kind: SceneKi
           ))}
         {kind === "sip" &&
           [0, 1, 2, 3].map((i) => (
-            <motion.circle key={i} cx={120 + i * 110} r="6" className="fill-amber-400" initial={{ cy: -10, opacity: 0 }} animate={{ cy: 200, opacity: [0, 1, 0] }} transition={{ duration: 3.5, repeat: Infinity, delay: i * 0.8 }} />
+              <motion.circle key={i} cx={120 + i * 110} r="6" className="fill-saffron-400" initial={{ cy: -10, opacity: 0 }} animate={{ cy: 200, opacity: [0, 1, 0] }} transition={{ duration: 3.5, repeat: Infinity, delay: i * 0.8 }} />
           ))}
 
         {/* Base road and trail */}
@@ -159,11 +159,11 @@ export function GoalScene({ kind, years, goalLabel, replayKey }: { kind: SceneKi
           style={{ originX: `${end.x}px`, originY: `${end.y - 42}px` }}
         >
           <circle cx={end.x} cy={end.y - 42} r="22" className="fill-white dark:fill-brand-900" />
-          <circle cx={end.x} cy={end.y - 42} r="22" fill="none" stroke="#2fc0b0" strokeWidth="2.5" />
+          <circle cx={end.x} cy={end.y - 42} r="22" fill="none" stroke="#2ad89d" strokeWidth="2.5" />
           {arrived && (
-            <motion.circle cx={end.x} cy={end.y - 42} r="22" fill="none" stroke="#2fc0b0" strokeWidth="2" initial={{ r: 22, opacity: 0.9 }} animate={{ r: 48, opacity: 0 }} transition={{ duration: 1.4, repeat: Infinity }} />
+            <motion.circle cx={end.x} cy={end.y - 42} r="22" fill="none" stroke="#2ad89d" strokeWidth="2" initial={{ r: 22, opacity: 0.9 }} animate={{ r: 48, opacity: 0 }} transition={{ duration: 1.4, repeat: Infinity }} />
           )}
-          <Dest x={end.x - 11} y={end.y - 53} width={22} height={22} className="text-peacock-500" />
+          <Dest x={end.x - 11} y={end.y - 53} width={22} height={22} className="text-saffron-600" />
         </motion.g>
 
         {/* Travelling token */}
@@ -173,7 +173,7 @@ export function GoalScene({ kind, years, goalLabel, replayKey }: { kind: SceneKi
           <Token x={-9} y={-9} width={18} height={18} className="text-white" />
         </g>
       </svg>
-      <div className="glass absolute top-3 left-3 rounded-full px-3 py-1 text-[0.7rem] font-semibold">
+      <div className="absolute top-3 left-3 rounded-full bg-[var(--bg)]/80 px-3 py-1 text-[0.7rem] font-semibold backdrop-blur">
         {years} year journey to your {goalLabel}
       </div>
     </div>

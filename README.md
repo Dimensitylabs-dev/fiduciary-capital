@@ -1,7 +1,9 @@
-# Fiduciary Capital website
+# Fiduciary Capital website · Option 2
 
-Modern, animated marketing website for Fiduciary Capital (AMFI-registered mutual fund distributor, Vasai).
+Personal, animated marketing website for Fiduciary Capital (AMFI-registered mutual fund distributor, Vasai).
 Built with Next.js 16 (App Router), React 19, Tailwind CSS 4, Motion and next-themes.
+
+This branch is a separate design from option 1.
 
 ## Run locally
 
@@ -29,15 +31,13 @@ Serve it with `npx serve out`.
 | --- | --- |
 | Phone, email, address, ARN, social links, client login URL | `lib/site.ts` |
 | Services, products, testimonials, achievements, gallery, FAQs, articles | `lib/content.ts` |
-| Brand colours (logo blue, peacock green), light and dark theme | `app/globals.css` |
+| Brand colours, light and dark theme | `app/globals.css` |
 | Calculator maths | `lib/finance.ts` |
 | Gallery photos and logo | `public/images/` |
 
-**Before launch:** the testimonials in `lib/content.ts` are samples written for the presentation. Replace them with real, consented
-client feedback. Add the Instagram URL in `lib/site.ts` (the icon stays hidden until it is set).
+**Before launch:** the testimonials in `lib/content.ts` are samples written for the presentation. Replace them with real, consented client feedback.
 
 ## Pages
 
-Home · About · Achievements & gallery · Testimonials · 6 service pages · 8 product pages · Calculators (SIP, child education,
-child wedding, retirement, dream home, dream car, dream vacation, custom goal) · Insights (3 articles) · Contact · Privacy · Terms.
-SEO: per-page metadata, Open Graph, JSON-LD (FinancialService), sitemap.xml, robots.txt.
+Home · About · Image gallery · Achievements · Testimonials · 6 service pages · 8 product pages · Calculators · Blog · Contact · Privacy · Terms.
+Downloads from the previous site are intentionally omitted.

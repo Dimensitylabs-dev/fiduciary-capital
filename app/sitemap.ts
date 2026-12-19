@@ -7,10 +7,10 @@ export const dynamic = "force-static";
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
   const paths = [
-    "", "/about", "/achievements", "/testimonials", "/calculators", "/insights", "/contact", "/privacy-policy", "/terms",
+    "", "/about", "/gallery", "/achievements", "/testimonials", "/calculators", "/blog", "/contact", "/privacy-policy", "/terms",
     ...services.map((s) => `/services/${s.slug}`),
     ...products.map((p) => `/products/${p.slug}`),
-    ...insights.map((p) => `/insights/${p.slug}`),
+    ...insights.map((p) => `/blog/${p.slug}`),
   ];
   return paths.map((p) => ({ url: `${site.url}${p}`, lastModified: now, changeFrequency: "monthly", priority: p === "" ? 1 : 0.7 }));
 }

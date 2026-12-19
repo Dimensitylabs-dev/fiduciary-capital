@@ -51,7 +51,7 @@ export function Calculators({ initial = "sip", compact = false }: { initial?: Sc
   return (
     <div>
       <div className="-mx-5 overflow-x-auto px-5 pb-2 [scrollbar-width:none] md:mx-0 md:px-0">
-        <div role="tablist" aria-label="Choose a calculator" className="mx-auto flex w-max gap-1 rounded-full border border-line bg-[var(--surface)] p-1.5 lg:w-fit lg:flex-wrap lg:justify-center">
+        <div role="tablist" aria-label="Choose a calculator" className="mx-auto flex w-max gap-1 lg:w-fit lg:flex-wrap lg:justify-center">
           {calculators.map((c) => (
             <button
               key={c.id}
@@ -64,7 +64,7 @@ export function Calculators({ initial = "sip", compact = false }: { initial?: Sc
               }`}
             >
               {active === c.id && (
-                <motion.span layoutId="calc-pill" className="absolute inset-0 rounded-full bg-gradient-to-r from-brand-500 to-peacock-500" transition={{ type: "spring", damping: 26, stiffness: 300 }} />
+                <motion.span layoutId="calc-pill" className="absolute inset-0 rounded-full bg-brand-500" transition={{ type: "spring", damping: 26, stiffness: 300 }} />
               )}
               <c.icon className="relative size-4" />
               <span className="relative">{c.label}</span>
@@ -90,7 +90,7 @@ export function Calculators({ initial = "sip", compact = false }: { initial?: Sc
       {!compact && (
         <p className="text-muted mx-auto mt-10 max-w-3xl text-center text-xs leading-relaxed">
           Calculations are illustrative, assume constant returns and inflation, and are not a promise of future returns. Mutual fund investments are subject to market
-          risks; read all scheme-related documents carefully. <Link href="/contact" className="font-semibold text-brand-500 underline-offset-2 hover:underline">Talk to us</Link> for a personalised plan.
+          risks; read all scheme-related documents carefully. <Link href="/contact" className="font-semibold text-brand-600 underline-offset-2 hover:underline">Talk to us</Link> for a personalised plan.
         </p>
       )}
     </div>
@@ -98,25 +98,24 @@ export function Calculators({ initial = "sip", compact = false }: { initial?: Sc
 }
 
 function Panel({ children, className = "" }: { children: ReactNode; className?: string }) {
-  return <div className={`surface rounded-[1.75rem] p-6 md:p-8 ${className}`}>{children}</div>;
+  return <div className={`border-t border-line pt-6 md:pt-8 ${className}`}>{children}</div>;
 }
 
 function ResultHero({ label, value, sub }: { label: string; value: number; sub?: ReactNode }) {
   return (
-    <div className="noise relative overflow-hidden rounded-3xl bg-gradient-to-br from-brand-600 to-brand-900 p-6 text-white">
-      <div className="pointer-events-none absolute -top-16 -right-10 size-48 rounded-full bg-peacock-400/40 blur-3xl" />
-      <p className="relative text-xs font-semibold tracking-wider text-white/70 uppercase">{label}</p>
-      <p className="relative mt-2 text-4xl font-bold tracking-tight md:text-5xl">
+    <div className="border-t border-line pt-6">
+      <p className="text-xs font-semibold tracking-wider text-brand-500 uppercase">{label}</p>
+      <p className="display mt-2 text-5xl tracking-tight text-brand-500 md:text-6xl">
         <AnimatedValue value={value} />
       </p>
-      {sub && <div className="relative mt-2 text-sm text-white/75">{sub}</div>}
+      {sub && <div className="text-muted relative mt-2 text-sm">{sub}</div>}
     </div>
   );
 }
 
 function Stat({ label, value }: { label: string; value: number }) {
   return (
-    <div className="rounded-2xl bg-[var(--surface-2)] p-4">
+    <div className="border-t border-line pt-4">
       <p className="text-muted text-xs">{label}</p>
       <p className="mt-1 text-lg font-bold">
         <AnimatedValue value={value} />
@@ -144,7 +143,7 @@ function SipCalc() {
         <Donut invested={r.invested} gains={r.gains} />
       </Panel>
       <div className="space-y-5">
-        <ResultHero label={`Estimated value in ${years} years`} value={r.value} sub={<>That is <b className="text-peacock-200">{(r.value / Math.max(r.invested, 1)).toFixed(1)}×</b> what you put in.</>} />
+        <ResultHero label={`Estimated value in ${years} years`} value={r.value} sub={<>That is <b>{(r.value / Math.max(r.invested, 1)).toFixed(1)}×</b> what you put in.</>} />
         <div className="grid grid-cols-2 gap-3">
           <Stat label="Total invested" value={r.invested} />
           <Stat label="Wealth gained" value={r.gains} />
@@ -179,7 +178,7 @@ function GoalCalc({ def, kind }: { def: GoalDef; kind: GoalKind }) {
               onChange={(e) => setName(e.target.value)}
               placeholder="e.g. Start my own café"
               maxLength={40}
-              className="mt-2 w-full rounded-xl border border-line bg-[var(--surface-2)] px-4 py-3 text-sm outline-none focus:border-brand-400"
+              className="mt-2 w-full border border-line bg-[var(--surface-2)] px-4 py-3 text-sm outline-none focus:border-brand-500"
             />
           </div>
         )}
@@ -194,7 +193,7 @@ function GoalCalc({ def, kind }: { def: GoalDef; kind: GoalKind }) {
         <ResultHero
           label="Monthly SIP needed"
           value={r.monthlySip}
-          sub={r.shortfall === 0 ? <>Great news: your savings already cover this goal.</> : <>Or a one-time investment of about <b className="text-peacock-200">{inr(r.lumpSum)}</b> today.</>}
+          sub={r.shortfall === 0 ? <>Great news: your savings already cover this goal.</> : <>Or a one-time investment of about <b>{inr(r.lumpSum)}</b> today.</>}
         />
         <div className="grid grid-cols-2 gap-3">
           <Stat label={`Cost after ${years} yrs`} value={r.futureCost} />
@@ -239,7 +238,7 @@ function RetirementCalc() {
       </Panel>
       <div className="space-y-5">
         <GoalScene kind="retirement" years={r.yearsToRetire} goalLabel="retirement" replayKey={`${age}-${ra}-${le}-${expense}-${inflation}-${pre}-${post}-${saved}`} />
-        <ResultHero label="Retirement corpus you need" value={r.corpus} sub={<>To cover <b className="text-peacock-200">{inr(r.expenseAtRetirement)}</b> a month at {ra}, rising with inflation till {le}.</>} />
+        <ResultHero label="Retirement corpus you need" value={r.corpus} sub={<>To cover <b>{inr(r.expenseAtRetirement)}</b> a month at {ra}, rising with inflation till {le}.</>} />
         <div className="grid grid-cols-2 gap-3">
           <Stat label="Monthly SIP needed" value={r.monthlySip} />
           <Stat label="Your savings will grow to" value={r.savingsFuture} />

@@ -1,69 +1,62 @@
-import { Quote, Star, UserRound } from "lucide-react";
-import { testimonials, type Testimonial } from "@/lib/content";
-import { SectionHeading } from "./ui/SectionHeading";
+"use client";
 
-function initials(name: string) {
-  return name
-    .split(/[\s&]+/)
-    .filter(Boolean)
-    .slice(0, 2)
-    .map((w) => w[0])
-    .join("")
-    .toUpperCase();
-}
+import { useEffect, useState } from "react";
+import { AnimatePresence, motion } from "motion/react";
+import { testimonials } from "@/lib/content";
 
-function Card({ t }: { t: Testimonial }) {
-  return (
-    <figure className="surface relative flex w-[320px] shrink-0 flex-col rounded-3xl p-7 transition-transform duration-300 hover:-translate-y-1 md:w-[380px]">
-      <Quote className="absolute top-6 right-6 size-10 text-brand-100 dark:text-white/5" />
-      <div className="flex gap-0.5 text-amber-400">
-        {Array.from({ length: 5 }).map((_, i) => (
-          <Star key={i} className="size-4 fill-current" />
-        ))}
-      </div>
-      <blockquote className="mt-5 flex-1 text-[0.98rem] leading-relaxed">&ldquo;{t.quote}&rdquo;</blockquote>
-      <figcaption className="mt-6 flex items-center gap-3 border-t border-line pt-5">
-        <span className="grid size-11 place-items-center rounded-full bg-gradient-to-br from-brand-500 to-peacock-400 text-sm font-bold text-white">
-          {t.anonymous ? <UserRound className="size-5" /> : initials(t.name)}
-        </span>
-        <span>
-          <span className="block text-sm font-semibold">{t.name}</span>
-          <span className="text-muted block text-xs">{t.detail}</span>
-        </span>
-      </figcaption>
-    </figure>
-  );
-}
-
-function Row({ items, duration, reverse = false }: { items: Testimonial[]; duration: string; reverse?: boolean }) {
-  return (
-    <div className="group flex overflow-hidden [mask-image:linear-gradient(90deg,transparent,black_8%,black_92%,transparent)]">
-      <div
-        className="animate-marquee flex shrink-0 gap-5 pr-5 group-hover:[animation-play-state:paused]"
-        style={{ ["--marquee-duration" as string]: duration, animationDirection: reverse ? "reverse" : "normal" }}
-      >
-        {[...items, ...items].map((t, i) => (
-          <Card key={i} t={t} />
-        ))}
-      </div>
-    </div>
-  );
-}
-
-/** Testimonials scroll right to left; hovering pauses a row so it can be read. */
 export function Testimonials({ heading = true }: { heading?: boolean }) {
-  const half = Math.ceil(testimonials.length / 2);
+  const [index, setIndex] = useState(0);
+  const [paused, setPaused] = useState(false);
+  const t = testimonials[index];
+
+  useEffect(() => {
+    if (paused) return;
+    const id = window.setInterval(() => setIndex((i) => (i + 1) % testimonials.length), 7000);
+    return () => window.clearInterval(id);
+  }, [paused]);
+
   return (
-    <section className="relative overflow-hidden py-24 md:py-32">
-      <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-peacock-50/60 to-transparent dark:via-peacock-500/[0.04]" />
+    <section
+      className={`relative overflow-hidden bg-[#05090d] text-white ${heading ? "py-24 md:py-32" : "pb-8"}`}
+      onMouseEnter={() => setPaused(true)}
+      onMouseLeave={() => setPaused(false)}
+    >
       {heading && (
-        <div className="container-x relative">
-          <SectionHeading eyebrow="Testimonials" title="Trusted by families" accent="across Vasai" text="Real conversations, real goals. Here is what investors say about working with us." />
+        <div className="container-x">
+          <span className="eyebrow !text-brand-300">Testimonials</span>
+          <h2 className="display mt-5 max-w-3xl text-4xl leading-[0.98] sm:text-5xl md:text-[3.6rem]">
+            Trusted by families <span className="text-brand-300">across Vasai</span>
+          </h2>
+          <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/60 md:text-lg">Sample notes for presentation. Real, consented client feedback will replace these before launch.</p>
         </div>
       )}
-      <div className="relative mt-16 space-y-5">
-        <Row items={testimonials.slice(0, half)} duration="60s" />
-        <Row items={testimonials.slice(half)} duration="70s" />
+      <div className="container-x mt-12">
+        <AnimatePresence mode="wait">
+          <motion.figure
+            key={t.name + t.quote}
+            initial={{ opacity: 0, y: 18 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -12 }}
+            transition={{ duration: 0.4 }}
+          >
+            <blockquote className="display max-w-5xl text-3xl leading-[1.15] md:text-5xl">&ldquo;{t.quote}&rdquo;</blockquote>
+            <figcaption className="mt-8 text-sm">
+              <span className="font-semibold">{t.name}</span>
+              <span className="text-white/55"> · {t.detail}</span>
+            </figcaption>
+          </motion.figure>
+        </AnimatePresence>
+        <div className="mt-10 flex flex-wrap gap-2">
+          {testimonials.map((item, i) => (
+            <button
+              key={item.name + i}
+              type="button"
+              aria-label={`Show testimonial from ${item.name}`}
+              onClick={() => setIndex(i)}
+              className={`h-1.5 rounded-full transition-all ${i === index ? "w-10 bg-brand-400" : "w-5 bg-white/20 hover:bg-brand-300"}`}
+            />
+          ))}
+        </div>
       </div>
     </section>
   );
@@ -71,11 +64,15 @@ export function Testimonials({ heading = true }: { heading?: boolean }) {
 
 export function TestimonialGrid() {
   return (
-    <div className="columns-1 gap-5 sm:columns-2 lg:columns-3 [&>*]:mb-5 [&>*]:break-inside-avoid">
-      {testimonials.map((t, i) => (
-        <div key={i} className="[&>figure]:w-full">
-          <Card t={t} />
-        </div>
+    <div className="grid gap-10 md:grid-cols-2">
+      {testimonials.map((t) => (
+        <figure key={t.name + t.quote} className="border-t border-line pt-6">
+          <blockquote className="display text-2xl leading-snug">&ldquo;{t.quote}&rdquo;</blockquote>
+          <figcaption className="mt-5 text-sm">
+            <span className="font-semibold">{t.name}</span>
+            <span className="text-muted"> · {t.detail}</span>
+          </figcaption>
+        </figure>
       ))}
     </div>
   );

@@ -23,13 +23,13 @@ export default function ContactPage() {
   return (
     <>
       <PageHero eyebrow="Contact us" title="Let's talk about" accent="your goals." text="Call, WhatsApp, drop by our Vasai office, or send a message and we'll call you back." crumbs={[{ label: "Contact" }]} />
-      <section className="container-x pb-24">
+      <section className="container-x py-16 pb-24">
         <div className="grid gap-8 lg:grid-cols-[0.85fr_1.15fr]">
           <div className="space-y-4">
             {cards.map((c, i) => {
               const inner = (
-                <div className="surface group flex items-start gap-4 rounded-3xl p-5 transition-all hover:-translate-y-0.5 hover:border-brand-300">
-                  <span className="grid size-12 shrink-0 place-items-center rounded-2xl bg-gradient-to-br from-brand-500 to-peacock-400 text-white transition-transform group-hover:scale-110 group-hover:rotate-6">
+                <div className="group flex items-start gap-4 border-t border-line py-5 transition-all hover:text-brand-600">
+                  <span className="grid size-12 shrink-0 place-items-center rounded-full bg-brand-500 text-white">
                     <c.icon className="size-5" />
                   </span>
                   <span>
@@ -49,16 +49,16 @@ export default function ContactPage() {
               );
             })}
             <Reveal delay={0.35}>
-              <a href={site.whatsapp} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-3 rounded-3xl bg-[#25D366] p-5 font-semibold text-white transition-transform hover:-translate-y-0.5">
+              <a href={site.whatsapp} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-3 rounded-full bg-[#25D366] p-5 font-semibold text-white transition-transform hover:-translate-y-0.5">
                 <SocialIcon name="whatsapp" className="size-6" /> Chat on WhatsApp
               </a>
             </Reveal>
             <Reveal delay={0.4}>
-              <div className="overflow-hidden rounded-3xl border border-line">
+              <div className="overflow-hidden border border-line">
                 <iframe
                   title="Fiduciary Capital office location"
                   src="https://www.google.com/maps?q=Janaki+Theater+Compound+Par+Naka+Vasai+West+401201&output=embed"
-                  className="h-64 w-full grayscale-[30%] dark:invert-[0.9] dark:hue-rotate-180"
+                  className="h-64 w-full grayscale-[20%] dark:invert-[0.9] dark:hue-rotate-180"
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
                 />

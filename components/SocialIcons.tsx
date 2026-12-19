@@ -28,7 +28,7 @@ export function SocialLinks({ className = "" }: { className?: string }) {
           target="_blank"
           rel="noopener noreferrer"
           aria-label={k}
-          className="grid size-10 place-items-center rounded-full border border-white/15 bg-white/5 text-white/80 transition-all duration-300 hover:-translate-y-1 hover:border-peacock-300 hover:bg-peacock-400 hover:text-brand-950"
+          className="grid size-10 place-items-center rounded-full border border-white/15 text-white/80 transition-all duration-300 hover:-translate-y-1 hover:border-brand-300 hover:bg-brand-500 hover:text-white"
         >
           <SocialIcon name={k} />
         </a>

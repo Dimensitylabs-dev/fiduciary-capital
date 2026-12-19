@@ -43,7 +43,7 @@ export function Slider({
         <label htmlFor={id} className="text-sm font-medium">
           {label}
         </label>
-        <div className="flex items-center rounded-xl border border-line bg-[var(--surface-2)] px-3 py-1.5 focus-within:border-brand-400">
+        <div className="flex items-center border-b border-line px-1 py-1.5 focus-within:border-brand-400">
           <input
             type="number"
             aria-label={label}
@@ -55,7 +55,7 @@ export function Slider({
               const v = Number(e.target.value);
               if (!Number.isNaN(v)) onChange(Math.min(max, Math.max(min, v)));
             }}
-            className="w-24 bg-transparent text-right text-sm font-bold text-brand-600 outline-none [appearance:textfield] dark:text-peacock-300 [&::-webkit-inner-spin-button]:appearance-none"
+            className="w-24 bg-transparent text-right text-sm font-bold text-brand-500 outline-none [appearance:textfield] [&::-webkit-inner-spin-button]:appearance-none"
           />
           {suffix && <span className="text-muted ml-1 text-xs">{suffix}</span>}
         </div>
@@ -95,8 +95,8 @@ export function GrowthBars({ data }: { data: { year: number; invested: number; v
       <svg viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="none" className="h-40 w-full" role="img" aria-label="Year by year growth of your investment">
         <defs>
           <linearGradient id={`v-${gid}`} x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stopColor="#2fc0b0" />
-            <stop offset="1" stopColor="#0b7fc4" />
+            <stop offset="0" stopColor="#2ad89d" />
+            <stop offset="1" stopColor="#0096d6" />
           </linearGradient>
         </defs>
         {data.map((d, i) => {
@@ -131,8 +131,8 @@ export function GrowthBars({ data }: { data: { year: number; invested: number; v
       <div className="text-muted mt-2 flex items-center justify-between text-[0.7rem]">
         <span>Year 1</span>
         <span className="flex gap-4">
-          <span className="flex items-center gap-1.5"><span className="size-2.5 rounded-sm bg-brand-900/40 dark:bg-brand-300/40" /> Invested</span>
-          <span className="flex items-center gap-1.5"><span className="size-2.5 rounded-sm bg-gradient-to-b from-peacock-400 to-brand-500" /> Value</span>
+          <span className="flex items-center gap-1.5"><span className="size-2.5 bg-brand-900/40 dark:bg-brand-300/40" /> Invested</span>
+          <span className="flex items-center gap-1.5"><span className="size-2.5 bg-gradient-to-b from-saffron-400 to-brand-500" /> Value</span>
         </span>
         <span>Year {data.length}</span>
       </div>
@@ -166,8 +166,8 @@ export function Donut({ invested, gains }: { invested: number; gains: number }) 
         />
         <defs>
           <linearGradient id="donut-g">
-            <stop offset="0" stopColor="#2fc0b0" />
-            <stop offset="1" stopColor="#0b7fc4" />
+            <stop offset="0" stopColor="#2ad89d" />
+            <stop offset="1" stopColor="#0096d6" />
           </linearGradient>
         </defs>
       </svg>

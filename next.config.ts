@@ -7,7 +7,14 @@ const nextConfig: NextConfig = {
   // `npm run build:preview` produces a static copy for client previews.
   ...(isPreview
     ? { output: "export", distDir: ".next-preview", trailingSlash: true, images: { unoptimized: true } }
-    : {}),
+    : {
+        async redirects() {
+          return [
+            { source: "/insights", destination: "/blog", permanent: true },
+            { source: "/insights/:slug", destination: "/blog/:slug", permanent: true },
+          ];
+        },
+      }),
   poweredByHeader: false,
 };
 
