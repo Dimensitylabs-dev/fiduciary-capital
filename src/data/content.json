@@ -1,0 +1,1277 @@
+{
+ "mutual-funds": {
+  "title": "Mutual fund",
+  "headline": "Your Gateway to Professional Portfolio Management",
+  "intro": [
+   "A Mutual Fund is one of the smartest and most affordable ways to grow your wealth. It brings together money from many investors and invests in a diversified basket of stocks, bonds, and other asset classes. With professional fund managers at the helm, you get access to expert-driven, diversified portfolios—without the stress of tracking markets every day. Whether you are a first-time investor or looking to diversify your portfolio, mutual funds offer flexible options to suit every goal."
+  ],
+  "sections": [
+   {
+    "id": "how-mutual-funds-help-grow-your-money",
+    "title": "How Mutual Funds Help Grow Your Money",
+    "items": [
+     {
+      "t": "li",
+      "x": "Power of Compounding – The longer you stay invested, the more your returns generate additional returns, multiplying your wealth over time."
+     },
+     {
+      "t": "li",
+      "x": "Rupee Cost Averaging – With SIPs, you invest regularly, buying more when prices are low and less when they’re high—balancing out market ups and downs."
+     },
+     {
+      "t": "li",
+      "x": "Diversification Advantage – Your money is spread across different companies, sectors, and asset classes, reducing risk while capturing growth opportunities."
+     },
+     {
+      "t": "li",
+      "x": "Professional Management – Skilled fund managers track the markets, select investments, and rebalance portfolios—so your money keeps working even when you’re not watching."
+     },
+     {
+      "t": "li",
+      "x": "Liquidity & Flexibility – You can start small, invest as per your goals, and redeem whenever you need, making mutual funds one of the most convenient growth options."
+     }
+    ]
+   },
+   {
+    "id": "ways-to-invest-in-mutual-funds",
+    "title": "Ways to Invest in Mutual Funds",
+    "items": [
+     {
+      "t": "li",
+      "x": "SIP (Systematic Investment Plan): A Systematic Investment Plan is the simplest way to start your investment journey. You invest a fixed amount at regular intervals—monthly, quarterly, or as you choose. This disciplined approach not only builds a saving habit but also helps you benefit from rupee cost averaging."
+     },
+     {
+      "t": "li",
+      "x": "SWP (Systematic Withdrawal Plan): If you want your investments to provide a regular income, a Systematic Withdrawal Plan is the perfect fit. You decide a fixed amount to withdraw periodically—monthly, quarterly, or yearly—and the rest of your money continues to stay invested and grow. It’s an ideal solution for retirees or anyone who wants a consistent cash flow without disturbing their long-term corpus."
+     },
+     {
+      "t": "li",
+      "x": "STP (Systematic Transfer Plan): For investors who prefer to avoid market volatility, a Systematic Transfer Plan offers a balanced route."
+     }
+    ]
+   },
+   {
+    "id": "how-are-your-mutual-fund-investments-tax",
+    "title": "How Are Your Mutual Fund Investments Taxed?",
+    "items": [
+     {
+      "t": "p",
+      "x": "Mutual fund schemes are classified into two categories for tax purposes based on their portfolio composition:"
+     },
+     {
+      "t": "li",
+      "x": "Equity Schemes: If a mutual fund holds 65% or more of its portfolio in equity instruments, it is considered an equity scheme. Short-Term Capital Gains (STCG): If you sell your equity scheme within one year of purchase, any gains are taxed at a flat rate of 20%."
+     },
+     {
+      "t": "li",
+      "x": "Long-Term Capital Gains (LTCG): If you hold the scheme for more than one year, gains exceeding Rs. 1.5 lakh are taxed at 12.5%."
+     },
+     {
+      "t": "li",
+      "x": "Debt Schemes: If a scheme’s equity exposure is less than 65%, it is classified as a debt scheme. For debt schemes, both short-term and long-term gains are added to your total income and taxed according to your income tax slab."
+     },
+     {
+      "t": "p",
+      "x": "Please note: These details refer to the provisions for FY 2025-26."
+     }
+    ]
+   },
+   {
+    "id": "how-we-help",
+    "title": "How We Help",
+    "items": [
+     {
+      "t": "p",
+      "x": "We make investing in mutual funds simple and stress-free. Our team helps you:"
+     },
+     {
+      "t": "li",
+      "x": "Choose the right funds for your goals and risk appetite."
+     },
+     {
+      "t": "li",
+      "x": "Plan investments through SIPs, SWPs, or STPs."
+     },
+     {
+      "t": "li",
+      "x": "Compare options and optimize returns."
+     },
+     {
+      "t": "li",
+      "x": "Track and review your portfolio for long-term growth."
+     }
+    ]
+   }
+  ],
+  "disclaimer": null
+ },
+ "insurance": {
+  "title": "Insurance",
+  "headline": "Insurance: Your Shield for a Secure Future",
+  "intro": [
+   "Life is full of uncertainties — but your financial security shouldn’t be one of them. Insurance acts as a safety net, protecting you and your loved ones from unforeseen events such as illness, accidents, or loss of life. It ensures that your dreams and responsibilities continue uninterrupted, even when life takes unexpected turns. Having the right insurance coverage not only safeguards your finances but also brings peace of mind — knowing that your future is protected."
+  ],
+  "sections": [
+   {
+    "id": "why-insurance-is-important",
+    "title": "Why Insurance Is Important",
+    "items": [
+     {
+      "t": "li",
+      "x": "Financial Security: Protects your family’s lifestyle and long-term goals in case of life’s uncertainties."
+     },
+     {
+      "t": "li",
+      "x": "Income Protection: Acts as a replacement income source in the event of death, disability, or illness."
+     },
+     {
+      "t": "li",
+      "x": "Peace of Mind: Reduces financial stress during emergencies."
+     },
+     {
+      "t": "li",
+      "x": "Wealth Protection: Prevents large medical or accident-related expenses from derailing your savings and investments."
+     },
+     {
+      "t": "li",
+      "x": "Goal Continuity: Ensures that education, home, and retirement goals stay on track despite unforeseen challenges."
+     }
+    ]
+   },
+   {
+    "id": "types-of-insurance",
+    "title": "Types of Insurance",
+    "items": [
+     {
+      "t": "h3",
+      "x": "Life Insurance"
+     },
+     {
+      "t": "p",
+      "x": "Life Insurance provides financial protection to your family in case of your untimely demise. It helps replace lost income, pay off loans, and secure your dependents’ future. It’s not just a policy — it’s a promise that your loved ones will be taken care of, no matter what."
+     },
+     {
+      "t": "h3",
+      "x": "Health Insurance"
+     },
+     {
+      "t": "p",
+      "x": "Health Insurance covers hospitalization, medical treatments, and critical illness expenses. With rising healthcare costs, it ensures quality medical care without impacting your savings. It’s an essential step towards a worry-free and healthy life."
+     },
+     {
+      "t": "h3",
+      "x": "General Insurance"
+     },
+     {
+      "t": "p",
+      "x": "General Insurance offers protection for your valuable assets — like home, vehicle, and business — against damages, theft, or unforeseen events. It ensures that your possessions and livelihood remain secure even during difficult times."
+     }
+    ]
+   },
+   {
+    "id": "why-choose-fundzbazar",
+    "title": "Why Choose FundzBazar",
+    "items": [
+     {
+      "t": "p",
+      "x": "At FundzBazar, you can explore, compare, and buy Life, Health, and General Insurance policies online — all in one place."
+     }
+    ]
+   },
+   {
+    "id": "how-we-can-help",
+    "title": "How We Can Help",
+    "items": [
+     {
+      "t": "p",
+      "x": "We make insurance planning effortless and effective. Our experts help you:"
+     },
+     {
+      "t": "li",
+      "x": "Assess your insurance needs based on income, lifestyle, and life goals."
+     },
+     {
+      "t": "li",
+      "x": "Choose the right mix of life, health, and general insurance for holistic protection."
+     },
+     {
+      "t": "li",
+      "x": "Compare plans from leading insurers to ensure value and transparency."
+     },
+     {
+      "t": "li",
+      "x": "Simplify documentation, renewal reminders, and claim assistance."
+     }
+    ]
+   }
+  ],
+  "disclaimer": null
+ },
+ "pms-aif": {
+  "title": "PMS & AIF",
+  "headline": "Unlock Wealth with Personalized, High-Growth Investing",
+  "intro": [],
+  "sections": [
+   {
+    "id": "understanding-pms",
+    "title": "Understanding PMS",
+    "items": [
+     {
+      "t": "p",
+      "x": "Portfolio Management Service (PMS) is a personalized investment solution designed for individuals and institutions with high net worth. It offers expert management of your portfolio with the goal of generating consistent, long-term returns while controlling risk. Unlike mutual funds, each PMS client owns a unique, separately managed portfolio. The fund manager actively manages your investments based on your goals, risk appetite, and time horizon."
+     },
+     {
+      "t": "p",
+      "x": "PMS portfolios can be:"
+     },
+     {
+      "t": "li",
+      "x": "Discretionary, where the fund manager takes investment decisions on your behalf."
+     },
+     {
+      "t": "li",
+      "x": "Non-Discretionary, where investments are made with your approval."
+     }
+    ]
+   },
+   {
+    "id": "what-makes-pms-unique",
+    "title": "What Makes PMS Unique",
+    "items": [
+     {
+      "t": "li",
+      "x": "Professional Management: Portfolios are managed by experienced fund managers following a well-researched investment strategy."
+     },
+     {
+      "t": "li",
+      "x": "Risk Control: Disciplined portfolio construction and continuous monitoring help manage market risks effectively."
+     },
+     {
+      "t": "li",
+      "x": "Transparency: Regular account statements, performance updates, and online portfolio access ensure complete visibility."
+     },
+     {
+      "t": "li",
+      "x": "Personalized Approach: Direct interaction with portfolio managers through reports, calls, or in-person meetings."
+     }
+    ]
+   },
+   {
+    "id": "why-investors-choose-pms",
+    "title": "Why Investors Choose PMS",
+    "items": [
+     {
+      "t": "li",
+      "x": "Expert stock selection based on in-depth research."
+     },
+     {
+      "t": "li",
+      "x": "A concentrated portfolio (typically 15–20 stocks) designed for higher return potential."
+     },
+     {
+      "t": "li",
+      "x": "Tailored investment strategies that align with your goals and financial objectives."
+     },
+     {
+      "t": "li",
+      "x": "Transparent cost structure and detailed portfolio reporting."
+     },
+     {
+      "t": "li",
+      "x": "Dedicated service experience and professional support."
+     }
+    ]
+   },
+   {
+    "id": "understanding-aif",
+    "title": "Understanding AIF",
+    "items": [
+     {
+      "t": "p",
+      "x": "Alternative Investment Funds (AIFs) are privately pooled investment vehicles that collect money from investors and deploy it into a wide range of non-traditional assets—such as private equity, venture capital, real estate, infrastructure, or hedge strategies. AIFs are ideal for investors seeking portfolio diversification and higher return potential beyond traditional asset classes. These funds are governed by SEBI (Alternative Investment Funds) Regulations, 2012, ensuring transparency and investor protection."
+     }
+    ]
+   },
+   {
+    "id": "key-characteristics-of-aifs",
+    "title": "Key Characteristics of AIFs",
+    "items": [
+     {
+      "t": "li",
+      "x": "Category I: Invests in start-ups, small & medium enterprises (SMEs), infrastructure, and socially beneficial sectors."
+     },
+     {
+      "t": "li",
+      "x": "Category II: Includes private equity and debt funds that do not employ leverage except for operational purposes."
+     },
+     {
+      "t": "li",
+      "x": "Category III: Employs complex or hedge strategies to generate short-term capital appreciation."
+     }
+    ]
+   },
+   {
+    "id": "why-consider-aif",
+    "title": "Why Consider AIF",
+    "items": [
+     {
+      "t": "li",
+      "x": "Pooled Investment: Funds are collectively invested across opportunities aligned with the fund’s mandate."
+     },
+     {
+      "t": "li",
+      "x": "Regulated & Transparent: Fully monitored by SEBI with clear disclosure and governance norms."
+     },
+     {
+      "t": "li",
+      "x": "Long-Term Focus: Category I & II AIFs have a minimum tenure of three years, encouraging disciplined investing."
+     },
+     {
+      "t": "li",
+      "x": "High Entry Threshold: Minimum investment of ₹1 crore, making it suitable for sophisticated investors."
+     },
+     {
+      "t": "li",
+      "x": "Aligned Interests: Fund managers invest their own capital (a defined minimum corpus) to ensure commitment and performance alignment."
+     }
+    ]
+   },
+   {
+    "id": "benefits-of-aif",
+    "title": "Benefits of AIF",
+    "items": [
+     {
+      "t": "li",
+      "x": "Access to exclusive, high-growth investment opportunities unavailable in public markets."
+     },
+     {
+      "t": "li",
+      "x": "Diversification across alternative asset classes for better risk-adjusted returns."
+     },
+     {
+      "t": "li",
+      "x": "Professionally managed portfolios with robust research and governance."
+     },
+     {
+      "t": "li",
+      "x": "Potential for superior long-term wealth creation compared to traditional instruments."
+     }
+    ]
+   },
+   {
+    "id": "how-we-help",
+    "title": "How We Help",
+    "items": [
+     {
+      "t": "p",
+      "x": "We simplify wealth creation by offering curated PMS and AIF solutions that align with your financial goals, investment horizon, and risk appetite. Our team works closely with reputed fund houses and portfolio managers to:"
+     },
+     {
+      "t": "li",
+      "x": "Identify suitable PMS or AIF strategies based on your objectives."
+     },
+     {
+      "t": "li",
+      "x": "Compare performance, philosophy, and costs transparently."
+     },
+     {
+      "t": "li",
+      "x": "Assist with onboarding, documentation, and periodic portfolio reviews."
+     },
+     {
+      "t": "li",
+      "x": "Keep you informed with regular updates and expert insights."
+     }
+    ]
+   }
+  ],
+  "disclaimer": null
+ },
+ "direct-equity": {
+  "title": "Direct Equity",
+  "headline": "Direct Equity: Own Your Wealth, Power Your Future",
+  "intro": [
+   "Direct Equity refers to investing directly in the shares of companies listed on the stock exchange. When you buy a company’s shares, you become a part-owner of that business — sharing in its profits, growth, and risks. Unlike mutual funds or portfolio management services, where professionals manage your investments, direct equity allows you to take full control of your portfolio — choosing which companies to invest in, when to buy, and when to sell. It’s an excellent way to build long-term wealth by participating in the growth of India’s vibrant corporate sector."
+  ],
+  "sections": [
+   {
+    "id": "why-invest-in-direct-equity",
+    "title": "Why Invest in Direct Equity?",
+    "items": [
+     {
+      "t": "li",
+      "x": "High Growth Potential: Equity investments have the potential to deliver higher returns compared to traditional instruments like FDs or bonds, especially over the long term."
+     },
+     {
+      "t": "li",
+      "x": "Ownership Advantage: As a shareholder, you own a piece of the company and benefit from its profits through capital appreciation and dividends."
+     },
+     {
+      "t": "li",
+      "x": "Liquidity: Listed shares can be easily bought and sold on the stock exchange, giving you flexibility and quick access to funds."
+     },
+     {
+      "t": "li",
+      "x": "Inflation-Beating Returns: Over time, equity investments can outpace inflation, helping your money retain and grow its real value."
+     },
+     {
+      "t": "li",
+      "x": "Portfolio Diversification: Investing across multiple sectors and companies helps balance overall portfolio performance."
+     }
+    ]
+   },
+   {
+    "id": "key-risks-to-consider",
+    "title": "Key Risks to Consider",
+    "items": [
+     {
+      "t": "p",
+      "x": "While equities offer high growth potential, they also come with certain risks — understanding them helps you invest wisely."
+     },
+     {
+      "t": "li",
+      "x": "Market Volatility: Stock prices fluctuate due to changes in market sentiment, economic conditions, and company performance."
+     },
+     {
+      "t": "li",
+      "x": "Company-Specific Risk: Poor management or business challenges can affect the company’s value."
+     },
+     {
+      "t": "li",
+      "x": "Timing Risk: Entering or exiting the market at the wrong time can impact returns."
+     }
+    ]
+   },
+   {
+    "id": "how-we-help",
+    "title": "How We Help",
+    "items": [
+     {
+      "t": "p",
+      "x": "We empower you to invest in equities with confidence and clarity. Our expert team helps you:"
+     },
+     {
+      "t": "li",
+      "x": "Identify fundamentally strong companies with growth potential."
+     },
+     {
+      "t": "li",
+      "x": "Provide research-based recommendations and sectoral insights."
+     },
+     {
+      "t": "li",
+      "x": "Guide you in building a diversified and goal-based equity portfolio."
+     },
+     {
+      "t": "li",
+      "x": "Assist with account setup, execution, and continuous monitoring."
+     }
+    ]
+   }
+  ],
+  "disclaimer": null
+ },
+ "fixed-deposit": {
+  "title": "Fixed Deposit",
+  "headline": "Fixed Deposit (FD): A Safe and Simple Way to Grow Your Money",
+  "intro": [
+   "A Fixed Deposit (FD) is one of the most trusted and straightforward ways to grow your savings securely. It allows you to invest a lump sum for a fixed period at a predetermined interest rate. At the end of the tenure, you receive your principal amount along with assured, predictable interest.",
+   "Whether you're saving for short-term needs or long-term financial security, FDs offer peace of mind with guaranteed returns."
+  ],
+  "sections": [
+   {
+    "id": "why-choose-a-fixed-deposit",
+    "title": "Why Choose a Fixed Deposit?",
+    "items": [
+     {
+      "t": "li",
+      "x": "Safety & Stability: FDs are considered one of the safest investment avenues, ideal for conservative investors seeking capital protection."
+     },
+     {
+      "t": "li",
+      "x": "Flexible Tenure Options: Choose deposit periods ranging from a 1 year to 5 years , depending on your financial goals."
+     },
+     {
+      "t": "li",
+      "x": "Regular Income Option : Opt for monthly, quarterly, half-yearly or annual interest payouts to create a consistent income stream."
+     },
+     {
+      "t": "li",
+      "x": "Tax-Saving Benefits : Bank Tax saver FDs qualify for tax deductions under Section 80C of the Income Tax Act."
+     },
+     {
+      "t": "li",
+      "x": "Loan Facility : If you need funds before maturity, you can avail a loan against your FD without breaking it."
+     }
+    ]
+   },
+   {
+    "id": "how-to-invest-in-a-fixed-deposit",
+    "title": "How to Invest in a Fixed Deposit",
+    "items": [
+     {
+      "t": "li",
+      "x": "We have both online and offline process."
+     },
+     {
+      "t": "li",
+      "x": "Choose the company & tenure to invest in FD"
+     },
+     {
+      "t": "li",
+      "x": "Select the client to invest in Primary or Joint names"
+     },
+     {
+      "t": "li",
+      "x": "Enter the amount to invest and make payment"
+     },
+     {
+      "t": "li",
+      "x": "Maturity amount will be credited to the bank account registered with FundzBazar"
+     }
+    ]
+   },
+   {
+    "id": "how-we-help",
+    "title": "How We Help",
+    "items": [
+     {
+      "t": "p",
+      "x": "We make investing in Fixed Deposits simple, transparent, and rewarding. Our support includes:"
+     },
+     {
+      "t": "li",
+      "x": "Guiding you in choosing the right FD type"
+     },
+     {
+      "t": "li",
+      "x": "Assisting with renewals or premature withdrawals"
+     },
+     {
+      "t": "li",
+      "x": "Suggesting FD-linked products for improved flexibility and liquidity"
+     }
+    ]
+   }
+  ],
+  "disclaimer": null
+ },
+ "bonds": {
+  "title": "Bonds",
+  "headline": "Bonds: Steady Income, Secure Growth",
+  "intro": [
+   "A Bond is a fixed-income investment where you, as an investor, lend money to an organization — such as a corporate, government body, or financial institution — for a specific period at a predetermined interest rate. In return, you receive regular interest payments and the repayment of your principal amount at maturity. Bonds are one of the most reliable ways to earn stable returns while balancing your investment portfolio. They are commonly issued by Central and State Governments, Municipal Corporations, and Private Entities to raise funds for infrastructure, development, or business expansion projects."
+  ],
+  "sections": [
+   {
+    "id": "why-invest-in-bonds",
+    "title": "Why Invest in Bonds?",
+    "items": [
+     {
+      "t": "li",
+      "x": "Regular Fixed Income: Earn interest at regular intervals, providing a predictable cash flow."
+     },
+     {
+      "t": "li",
+      "x": "Attractive Interest Rates: Bonds often offer higher returns than traditional savings options."
+     },
+     {
+      "t": "li",
+      "x": "Tax Advantages: No TDS (Tax Deducted at Source) on interest earned from Government Securities (G-Sec), State Development Loans (SDLs), and Sovereign Gold Bonds (SGBs)."
+     },
+     {
+      "t": "li",
+      "x": "Portfolio Diversification: Bonds add stability and reduce overall portfolio risk by balancing equity exposure."
+     },
+     {
+      "t": "li",
+      "x": "Easy Liquidity: Most bonds are tradable on public exchanges, allowing you to buy or sell before maturity if needed."
+     }
+    ]
+   },
+   {
+    "id": "how-to-invest-in-bonds",
+    "title": "How to Invest in Bonds",
+    "items": [
+     {
+      "t": "li",
+      "x": "Choose the Type of Bond: Select from Government Bonds, Corporate Bonds, Tax-Free Bonds, or Sovereign Gold Bonds based on your goals and risk appetite."
+     },
+     {
+      "t": "li",
+      "x": "Check Tenure & Yield: Review the bond’s maturity period, coupon rate (interest rate), and yield to understand potential returns."
+     },
+     {
+      "t": "li",
+      "x": "Complete the Investment: Invest through our platform or with assistance from our advisors. The process is simple, transparent, and fully compliant."
+     },
+     {
+      "t": "li",
+      "x": "Earn Regular Interest: Receive fixed interest payments as scheduled and get your full principal back at maturity."
+     }
+    ]
+   },
+   {
+    "id": "how-we-help",
+    "title": "How We Help",
+    "items": [
+     {
+      "t": "p",
+      "x": "We make investing in bonds simple, safe, and strategic. Our experts help you:"
+     },
+     {
+      "t": "li",
+      "x": "Identify suitable bonds aligned with your investment horizon and income needs."
+     },
+     {
+      "t": "li",
+      "x": "Compare interest rates, credit ratings, and issuers to ensure informed decisions."
+     },
+     {
+      "t": "li",
+      "x": "Facilitate easy bond trading and liquidity management."
+     },
+     {
+      "t": "li",
+      "x": "Build a diversified fixed-income portfolio that complements your financial goals."
+     }
+    ]
+   }
+  ],
+  "disclaimer": null
+ },
+ "smallcase": {
+  "title": "Small case",
+  "headline": "Smallcase: Invest Smart in Themed Portfolios",
+  "intro": [
+   "A smallcase is a smart, research-backed way to invest in the market. It’s essentially a basket of exchange-traded securities—such as stocks and ETFs—built around a specific theme, idea, or strategy. Each smallcase typically includes 2 to 50 carefully selected securities, designed to help investors achieve a particular financial objective."
+  ],
+  "sections": [
+   {
+    "id": "how-is-it-different-from-investing-in-st",
+    "title": "How Is It Different from Investing in Stocks?",
+    "items": [
+     {
+      "t": "p",
+      "x": "Instead of buying individual stocks, smallcases let you invest in diversified portfolios that reduce stock-specific risk. You don’t need to track every company—simply invest in ideas you believe in, with professionally curated portfolios that reflect themes like technology, infrastructure, consumption, or sustainability. There are no additional fees for smallcase transactions beyond your standard brokerage charges."
+     }
+    ]
+   },
+   {
+    "id": "which-smallcase-should-you-invest-in",
+    "title": "Which Smallcase Should You Invest In?",
+    "items": [
+     {
+      "t": "p",
+      "x": "Smallcases are most effective for long-term investing. Choose a theme or strategy you believe will perform well over time—such as India’s growth story, rural demand, or green energy. Each smallcase carries a risk label, helping you find one that matches your risk appetite and financial goals."
+     }
+    ]
+   },
+   {
+    "id": "tracking-your-smallcase",
+    "title": "Tracking Your Smallcase",
+    "items": [
+     {
+      "t": "p",
+      "x": "When you invest, your smallcase starts with an index value of 100, making it easy to track your total returns without monitoring every stock individually. You can also review detailed performance metrics to assess how your smallcase is progressing over time."
+     }
+    ]
+   },
+   {
+    "id": "flexibility-to-manage-your-portfolio",
+    "title": "Flexibility to Manage Your Portfolio",
+    "items": [
+     {
+      "t": "p",
+      "x": "You have complete control over your investments. Add or remove stocks anytime using the ‘Manage’ option to customize your portfolio. However, avoid selling smallcase stocks directly from your broker platform, as this can cause mismatches with your smallcase holdings."
+     }
+    ]
+   },
+   {
+    "id": "lock-in-period",
+    "title": "Lock-In Period",
+    "items": [
+     {
+      "t": "p",
+      "x": "There is no lock-in period for smallcases—you can exit anytime. However, since smallcases are built for long-term wealth creation, staying invested over time allows you to fully benefit from the underlying theme or strategy."
+     }
+    ]
+   },
+   {
+    "id": "do-s-and-don-ts",
+    "title": "Do’s and Don’ts",
+    "items": [
+     {
+      "t": "h3",
+      "x": "Do:"
+     },
+     {
+      "t": "li",
+      "x": "Start a Systematic Investment Plan (SIP) to invest periodically and reduce the impact of market volatility."
+     },
+     {
+      "t": "li",
+      "x": "Rebalance regularly to ensure your portfolio stays aligned with the original idea or strategy."
+     },
+     {
+      "t": "h3",
+      "x": "Don’t:"
+     },
+     {
+      "t": "li",
+      "x": "Sell smallcase stocks directly on your broker platform. Always use the smallcase interface to keep holdings in sync."
+     },
+     {
+      "t": "li",
+      "x": "Let emotions guide your investment decisions. Long-term patience delivers better results than reacting to short-term fluctuations."
+     }
+    ]
+   },
+   {
+    "id": "how-we-can-help",
+    "title": "How We Can Help",
+    "items": [
+     {
+      "t": "p",
+      "x": "We make Smallcase investing simple, guided, and seamless. Our experts help you:"
+     },
+     {
+      "t": "li",
+      "x": "Identify Smallcases that match your goals and risk appetite."
+     },
+     {
+      "t": "li",
+      "x": "Set up SIPs for disciplined, long-term investing."
+     },
+     {
+      "t": "li",
+      "x": "Monitor and rebalance portfolios to stay aligned with your financial strategy."
+     }
+    ]
+   }
+  ],
+  "disclaimer": null
+ },
+ "sif": {
+  "title": "Specialized Investment Fund (SIF)",
+  "headline": "Specialized Investment Fund (SIF): The Bridge to Sophisticated Investing",
+  "intro": [],
+  "sections": [
+   {
+    "id": "understanding-sif",
+    "title": "Understanding SIF",
+    "items": [
+     {
+      "t": "p",
+      "x": "Specialized Investment Funds (SIFs) are a new investment vehicle designed to bridge the gap between Mutual funds and high-ticket options like Portfolio Management Services (PMS) and Alternative Investment Funds (AIFs)"
+     },
+     {
+      "t": "p",
+      "x": "1. SIFs operate under a regulated framework managed by SEBI, ensuring transparency and investor protection while offering flexible, strategy-focused investing."
+     }
+    ]
+   },
+   {
+    "id": "what-makes-sif-unique",
+    "title": "What Makes SIF Unique?",
+    "items": [
+     {
+      "t": "p",
+      "x": "SIFs stand out because they combine the regulatory safety of mutual funds with the strategic flexibility of high-net-worth products:"
+     },
+     {
+      "t": "li",
+      "x": "Accessible Entry Point: The minimum investment is ₹10 Lakh."
+     },
+     {
+      "t": "li",
+      "x": "Two mandate: Long – capture upside during bull market and Short – better protect downside during bearish / volatile markets."
+     },
+     {
+      "t": "li",
+      "x": "Advanced derivative Strategies: Unlike standard mutual funds, SIFs can employ advanced derivative strategies (eg. covered calls, collar, Straddle / strangle & many more) for better downside protection & income generation) . SIF are permitted to take limited short positions (up to 25% of the portfolio) to hedge risks & profits from selling at high and buying at low without owning stocks."
+     }
+    ]
+   },
+   {
+    "id": "why-investors-choose-sif",
+    "title": "Why Investors Choose SIF",
+    "items": [
+     {
+      "t": "li",
+      "x": "Access to AIF-Style Strategies: SIFs provide retail-affluent investors access to complex strategies (like long-short equity) that were previously available mainly through AIFs."
+     },
+     {
+      "t": "li",
+      "x": "Lower Volatility & opportunity to earn higher expected returns: The ability to take short positions allows the fund manager to hedge risks, potentially reducing portfolio volatility during volatile and bearish period."
+     },
+     {
+      "t": "li",
+      "x": "Best of Both Worlds: Investors get the balance of a structured regulatory environment (like Mutual Funds) with high strategic flexibility (like PMS/AIFs)"
+     },
+     {
+      "t": "li",
+      "x": "Ideal for Diversification: SIFs serve as an excellent solution for incremental allocation to diversify across strategies and aim for better risk-adjusted returns."
+     }
+    ]
+   },
+   {
+    "id": "quick-comparison-where-does-sif-fit",
+    "title": "Quick Comparison: Where does SIF fit?",
+    "items": []
+   }
+  ],
+  "disclaimer": "Disclaimer: Investments in Specialized Investment Fund involves relatively higher risk including potential loss of capital, liquidity risk and market volatility. Please read all investment strategy related documents carefully before making the investment decision."
+ },
+ "portfolio-guidance": {
+  "title": "Portfolio Guidance",
+  "headline": "Portfolio Review and Investment Guidance",
+  "intro": [
+   "Investing is not a one-time activity — it’s an ongoing journey. As markets change, goals evolve, and new opportunities arise, your investment portfolio must adapt too. That’s why regular portfolio review and expert guidance are essential to keep your money working efficiently and your goals within reach."
+  ],
+  "sections": [
+   {
+    "id": "why-portfolio-review-matters",
+    "title": "Why Portfolio Review Matters",
+    "items": [
+     {
+      "t": "p",
+      "x": "Even the best investment plan needs fine-tuning over time. Market conditions, fund performance, or personal circumstances can shift, and what worked yesterday may not be right today."
+     },
+     {
+      "t": "p",
+      "x": "Through periodic reviews, we ensure your portfolio remains aligned with your risk profile, financial goals, and market dynamics."
+     }
+    ]
+   },
+   {
+    "id": "what-we-do",
+    "title": "What We Do",
+    "items": [
+     {
+      "t": "li",
+      "x": "Comprehensive Portfolio Analysis: We assess your existing investments — across mutual funds and other products — to evaluate diversification, performance, and overlap."
+     },
+     {
+      "t": "li",
+      "x": "Rebalancing for Optimal Allocation: We realign your portfolio between equity, debt, and other assets to maintain the ideal risk-return balance."
+     },
+     {
+      "t": "li",
+      "x": "Performance Monitoring: Continuous tracking of fund performance ensures your money stays in top-performing schemes."
+     },
+     {
+      "t": "li",
+      "x": "Product Suitability: The market offers countless investment products — but not every product is right for everyone. Our role is to help you identify regulated, reliable, and suitable options that align with your risk profile, time horizon, liquidity needs, and tax considerations."
+     },
+     {
+      "t": "li",
+      "x": "Actionable Insights: Clear recommendations help you make timely decisions — whether to hold, switch, or rebalance."
+     }
+    ]
+   }
+  ],
+  "disclaimer": null,
+  "closing": "Stay aligned, stay ahead — keep your investments on track."
+ },
+ "insurance-services": {
+  "title": "Insurance Services",
+  "headline": "Insurance Services and Guidance",
+  "intro": [
+   "Insurance policies are designed to safeguard different aspects of your life — from your income and health to your property and business. Each policy serves a specific purpose, helping you manage risks that could otherwise drain your savings or disrupt your financial plans.",
+   "The key is not just buying any policy, but buying the right one, at the right time, and in the right proportion — aligned to your goals, income, and responsibilities."
+  ],
+  "sections": [
+   {
+    "id": "types-of-insurance-we-guide-you-on",
+    "title": "Types of Insurance We Guide You On",
+    "items": [
+     {
+      "t": "li",
+      "x": "Life Insurance: Protects your family’s future in case of life’s uncertainties. It ensures that their goals — education, lifestyle, and dreams — remain secure even in your absence."
+     },
+     {
+      "t": "li",
+      "x": "Health Insurance: Covers hospitalization, critical illnesses, and medical expenses, ensuring that unexpected healthcare costs don’t impact your savings."
+     },
+     {
+      "t": "li",
+      "x": "General Insurance: Protects your assets — such as your home, vehicle, travel, or business — against loss, damage, or liability."
+     },
+     {
+      "t": "li",
+      "x": "Term & Investment-Linked Plans: We help you understand and select policies that not only offer protection but also assist in disciplined wealth creation."
+     }
+    ]
+   },
+   {
+    "id": "what-we-do",
+    "title": "What We Do",
+    "items": [
+     {
+      "t": "li",
+      "x": "Assess Your Protection Needs: We analyze your family structure, income, and liabilities to determine the right coverage amount."
+     },
+     {
+      "t": "li",
+      "x": "Evaluate Existing Policies: Review current insurance plans for gaps, overlaps, or outdated features."
+     },
+     {
+      "t": "li",
+      "x": "Recommend the Right Mix: Suggest suitable life, health, and general insurance plans that align with your financial goals and lifestyle."
+     },
+     {
+      "t": "li",
+      "x": "Ensure Affordability & Adequacy: Balance coverage with cost-effectiveness, so your protection never strains your budget."
+     },
+     {
+      "t": "li",
+      "x": "Assist with Renewals & Claims: Provide ongoing support for policy servicing, renewal tracking, and smooth claim assistance."
+     },
+     {
+      "t": "li",
+      "x": "Integrate with Financial Goals: Ensure your insurance coverage complements your broader investment and wealth strategy."
+     }
+    ]
+   }
+  ],
+  "disclaimer": null,
+  "closing": "Protect today, prosper tomorrow — secure your future with the right insurance."
+ },
+ "tax-optimization": {
+  "title": "Tax Optimization",
+  "headline": "Optimize Taxes, Maximize Wealth",
+  "intro": [
+   "Tax planning involves optimizing your wealth creation and protecting your health, life and assets while aligning all these with existing provisions in our tax laws. This should also consider all your sources of income. Tax planning should never be done in isolation. Tax saving just for the sake of utilizing an available section often leads to bad financial decisions. Tax planning should always get linked to overall financial planning paradigm of yours. There is a subtle difference between paying minimum possible tax and saving maximum possible tax. We always prioritize the former.",
+   "We make it a top priority to first calculate your tax liability and then look for ways to save tax while achieving various financial goals. Businesses and individuals pay the lowest amount of taxes allowable by law because we continually look for ways to minimize your taxes throughout the year and not just at the end of the year.",
+   "With the growing complexity and diversity of available options for tax planning purposes, it is important that we critically examine and bring across to you all the options available in the present investment market to optimize post tax return and choose the most suitable for you so that you live a stress-free life."
+  ],
+  "sections": [
+   {
+    "id": "options",
+    "title": "Common tax-saving options",
+    "items": [
+     {
+      "t": "p",
+      "x": "Some common tax saving options available for individuals can be exercised while planning the below mentioned activities:"
+     },
+     {
+      "t": "li",
+      "x": "Creation of long-term wealth"
+     },
+     {
+      "t": "li",
+      "x": "Taking life insurance cover"
+     },
+     {
+      "t": "li",
+      "x": "Opting for health insurance cover and health check-up"
+     },
+     {
+      "t": "li",
+      "x": "Availing home loan for buying property"
+     },
+     {
+      "t": "li",
+      "x": "Getting higher education financed for self/children through education loan"
+     },
+     {
+      "t": "li",
+      "x": "Donating for a charitable cause"
+     }
+    ]
+   }
+  ],
+  "disclaimer": null,
+  "closing": "Smart tax planning is not just about saving money—it's about integrating taxes with your broader financial goals to unlock long-term benefits and peace of mind."
+ },
+ "digital-investment": {
+  "title": "Digital Investment",
+  "headline": "The world has gone digital — and so has investing.",
+  "intro": [
+   "Gone are the days of long forms, paperwork, and waiting for confirmations. Today, you can explore, invest, and track your entire portfolio anytime, anywhere — all with a few clicks.",
+   "We bring you the power of digital investing through FundzBazar — a one-stop online platform designed to make investing effortless, transparent, and convenient for every investor."
+  ],
+  "sections": [
+   {
+    "id": "why-go-digital",
+    "title": "Why Go Digital?",
+    "items": [
+     {
+      "t": "p",
+      "x": "Digitalization has transformed how investors manage their wealth. With easy access to data, smart analytics, and real-time updates, you stay in control of your finances — wherever you are."
+     },
+     {
+      "t": "li",
+      "x": "Invest Anytime, Anywhere: Access your investment account 24x7 — from home, office, or while travelling."
+     },
+     {
+      "t": "li",
+      "x": "Paperless & Hassle-Free: No physical forms, no delays — everything happens online, securely and instantly."
+     },
+     {
+      "t": "li",
+      "x": "Track & Monitor Effortlessly: View your portfolio performance, transactions, and fund details in real time."
+     },
+     {
+      "t": "li",
+      "x": "Quick Execution: Invest, switch, or redeem instantly — your money moves when you do."
+     },
+     {
+      "t": "li",
+      "x": "Safe & Secure: Advanced encryption ensures that your data and transactions remain protected."
+     }
+    ]
+   },
+   {
+    "id": "what-you-can-do-with-fundzbazar",
+    "title": "What You Can Do with FundzBazar",
+    "items": [
+     {
+      "t": "p",
+      "x": "FundzBazar is not just an investment platform — it’s your complete financial companion."
+     },
+     {
+      "t": "li",
+      "x": "Invest in Multiple Products: Mutual Funds, SIPs, Fixed Deposits, Bonds, NPS, Insurance, and more — all in one place."
+     },
+     {
+      "t": "li",
+      "x": "Start SIPs in Seconds: Automate your investments and build wealth systematically."
+     },
+     {
+      "t": "li",
+      "x": "Compare & Choose Smartly: Get access to research-backed insights and fund comparisons."
+     },
+     {
+      "t": "li",
+      "x": "Stay Updated: Receive real-time alerts, fund recommendations, and portfolio reviews."
+     },
+     {
+      "t": "li",
+      "x": "Go Paperless: Digital onboarding, KYC, and e-signatures make the process quick and effortless."
+     }
+    ]
+   },
+   {
+    "id": "how-we-add-value",
+    "title": "How We Add Value",
+    "items": [
+     {
+      "t": "p",
+      "x": "We combine our personal advisory expertise with FundzBazar’s digital convenience — giving you the best of both worlds. We help you:"
+     },
+     {
+      "t": "li",
+      "x": "Set up your FundzBazar account and get started instantly."
+     },
+     {
+      "t": "li",
+      "x": "Plan and execute your goal-based investments online."
+     },
+     {
+      "t": "li",
+      "x": "Receive periodic portfolio reviews and expert recommendations."
+     },
+     {
+      "t": "li",
+      "x": "Stay informed with market updates, performance reports, and alerts."
+     }
+    ]
+   }
+  ],
+  "disclaimer": null,
+  "closing": "Empower your wealth with digital ease and expert guidance."
+ },
+ "goal-based-investment": {
+  "title": "Goal based Investments",
+  "headline": "Goal-Based Investment",
+  "intro": [
+   "Every financial journey begins with a dream — a new home, your child’s education, a comfortable retirement, or a luxurious vacation. But dreams don’t come true by chance — they need a clear plan, the right investments, and time. That’s where Goal-Based Financial Planning comes in.",
+   "We believe investing should always start with a purpose. Instead of chasing returns, we help you invest with clarity — linking every rupee you invest to a specific goal that matters to you.",
+   "Whether your goals are short-term (like buying a car), medium-term (like funding higher education), or long-term (like building a retirement corpus), our strategies help you stay on track — step by step."
+  ],
+  "sections": [
+   {
+    "id": "why-it-matters",
+    "title": "Why It Matters",
+    "items": [
+     {
+      "t": "li",
+      "x": "Purpose-Driven Investing: Every investment has a clear reason and timeline."
+     },
+     {
+      "t": "li",
+      "x": "Realistic & Measurable: You know how much you need, by when, and how to get there."
+     },
+     {
+      "t": "li",
+      "x": "Disciplined & Consistent: Systematic investments (SIPs) keep you committed and focused."
+     },
+     {
+      "t": "li",
+      "x": "Smarter Risk Management: Each goal has its own asset allocation — balancing growth and safety."
+     },
+     {
+      "t": "li",
+      "x": "Peace of Mind: You will always know where you stand and how close you are to your dreams."
+     }
+    ]
+   },
+   {
+    "id": "how-we-help-you-achieve-your-goals",
+    "title": "How We Help You Achieve Your Goals",
+    "items": [
+     {
+      "t": "li",
+      "x": "Understand Your Dreams: We start with your aspirations — not just numbers."
+     },
+     {
+      "t": "li",
+      "x": "Define Financial Goals: We translate them into specific, time-bound, and achievable financial targets."
+     },
+     {
+      "t": "li",
+      "x": "Assess Your Risk Profile: We understand your comfort with risk to design a plan that feels right."
+     },
+     {
+      "t": "li",
+      "x": "Create a Custom Investment Roadmap: Using mutual funds and other instruments, we build a goal-linked portfolio."
+     },
+     {
+      "t": "li",
+      "x": "Track & Review Progress: Regular reviews ensure you stay aligned with your goals, even if life or markets change."
+     }
+    ]
+   }
+  ],
+  "disclaimer": null,
+  "closing": "Invest with purpose, achieve with confidence."
+ },
+ "investor-education": {
+  "title": "Investor Education",
+  "headline": "Empowering Investors Through Knowledge",
+  "intro": [
+   "We believe that an informed investor is a confident investor.",
+   "Our mission is not just to help clients invest — but to help them understand their investments.",
+   "That’s why we place strong emphasis on Investor Education & Awareness, guiding our clients to make smart, independent, and informed financial decisions.",
+   "We understand that financial markets can often seem complex and intimidating. Through continuous education, regular interactions, and easy-to-understand insights, we simplify finance — empowering you to invest wisely and confidently."
+  ],
+  "sections": [
+   {
+    "id": "why-investor-education-matters",
+    "title": "Why Investor Education Matters",
+    "items": [
+     {
+      "t": "p",
+      "x": "Knowledge builds confidence — and confidence builds better investors."
+     },
+     {
+      "t": "p",
+      "x": "When you understand where and why your money is being invested, you’re better equipped to make decisions aligned with your life goals."
+     },
+     {
+      "t": "p",
+      "x": "That’s why we focus on spreading awareness across:"
+     },
+     {
+      "t": "li",
+      "x": "Understanding investment products like Mutual Funds, Bonds, PMS, AIFs, and Insurance."
+     },
+     {
+      "t": "li",
+      "x": "Clarifying financial concepts such as risk, diversification, compounding, and asset allocation."
+     },
+     {
+      "t": "li",
+      "x": "Highlighting new market opportunities and regulatory updates that impact investments."
+     },
+     {
+      "t": "li",
+      "x": "Promoting disciplined investing habits through SIPs, long-term planning, and regular reviews."
+     }
+    ]
+   },
+   {
+    "id": "how-we-educate-engage",
+    "title": "How We Educate & Engage",
+    "items": [
+     {
+      "t": "p",
+      "x": "We conduct a variety of educational initiatives designed to make financial learning simple, interactive, and impactful:"
+     },
+     {
+      "t": "li",
+      "x": "Investor Awareness Programs: Engaging workshops and seminars for individuals and groups to understand financial products and strategies."
+     },
+     {
+      "t": "li",
+      "x": "Training Sessions & Webinars: Regular online and offline sessions that cover topics like market trends, tax planning, retirement, and goal-based investing."
+     },
+     {
+      "t": "li",
+      "x": "Monthly Market Insights: Easy-to-read updates on new fund launches, market movements, and smart investment opportunities."
+     },
+     {
+      "t": "li",
+      "x": "Personalized Advisory Sessions: One-on-one consultations where we explain product suitability, performance, and long-term impact."
+     },
+     {
+      "t": "li",
+      "x": "Educational Resources: Videos, newsletters, and infographics that simplify financial concepts for everyday investors."
+     }
+    ]
+   },
+   {
+    "id": "how-we-add-value",
+    "title": "How We Add Value",
+    "items": [
+     {
+      "t": "p",
+      "x": "Education is not an add-on — it’s at the core of our advisory philosophy."
+     },
+     {
+      "t": "p",
+      "x": "We ensure that every client is equipped with:"
+     },
+     {
+      "t": "li",
+      "x": "The knowledge to understand risk and return."
+     },
+     {
+      "t": "li",
+      "x": "The awareness to identify suitable products."
+     },
+     {
+      "t": "li",
+      "x": "The clarity to stay disciplined and avoid emotional investing."
+     },
+     {
+      "t": "li",
+      "x": "The confidence to make informed financial choices."
+     }
+    ]
+   },
+   {
+    "id": "stay-updated-stay-empowered",
+    "title": "Stay Updated, Stay Empowered",
+    "items": [
+     {
+      "t": "p",
+      "x": "The financial world is constantly evolving — and we make sure our clients evolve with it."
+     },
+     {
+      "t": "p",
+      "x": "Through regular updates, new fund insights, and awareness sessions, we keep you informed about every new opportunity that can add value to your portfolio."
+     }
+    ]
+   }
+  ],
+  "disclaimer": null,
+  "closing": "Because when knowledge and guidance come together — confidence follows, and growth begins."
+ },
+ "_about": {
+  "story": "Fiduciary Capital was founded in 2020 with the intention of providing professional Financial Services to our Clients in the various areas of Finance. It was founded by Ms. Aishwarya Ravindra Mohol. She holds a Bachelor of Engineering degree from Mumbai University and is a post Graduate Finance from Symbiosis International University. She has worked in the Banking Industry for 5 years. Her first stint was with Axis Bank in the Treasury department where she handled multiple Forex deals like Capital Account Transactions (FDI, ODI, etc.)and Current Account Transactions (inwards and outwards deals). She later went on to handle the Forex deals in IndusInd bank handling big Corporates. She now runs a Financial Consultancy of hers and spearheads various products like Risk Management, Taxation Planning, Loans, Fund Raising, Private Equity and so on. You can get in touch with her on",
+  "why": "Our mutual funds are designed to offer diversified portfolios, low fees, and expert management to help you achieve your financial goals."
+ }
+}
