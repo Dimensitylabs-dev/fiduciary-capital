@@ -611,3 +611,12 @@ h3,.tile h3,.idx h3,.st h3{font-family:var(--head);font-weight:500}
 .dawn{height:min(100%,560px)}
 .hero .calc{background:rgba(255,253,248,.97);backdrop-filter:none;-webkit-backdrop-filter:none}
 .gp-stop.up span{order:1;margin:0}.gp-stop.up b{order:2;margin:0 0 2px}
+
+.life{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:36px}
+.life-c{display:block;padding:12px 12px 22px;border-radius:30px;background:var(--lg-fill);border:1px solid var(--line);transition:transform .45s cubic-bezier(.34,1.56,.64,1),box-shadow .3s}
+.life-c:hover{transform:translateY(-8px) rotate(-.6deg);box-shadow:0 26px 44px -26px rgba(11,31,58,.55)}
+.life-c img{display:block;width:100%;height:auto;border-radius:20px}
+.life-c h3{font:500 21px var(--head);letter-spacing:-.02em;margin:16px 10px 4px}
+.life-c p{margin:0 10px;font-size:14.5px;line-height:1.45;color:var(--muted)}
+@media (max-width:1000px){.life{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.life{grid-template-columns:1fr}}

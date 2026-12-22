@@ -55,6 +55,29 @@ export default function Home() {
         </div>
       </section>
 
+      <section id="life" style={{ paddingTop: 0 }}>
+        <div className="wrap">
+          <div className="sh rv">
+            <div><span className="eyebrow">What it is for</span><h2 className="t">Money grows. <em>So does the life it pays for.</em></h2></div>
+            <p>Pick a picture to see what monthly amount gets you there.</p>
+          </div>
+          <div className="life">
+            {[
+              ["home", "home", "A home of your own", "Plan the down payment years ahead."],
+              ["education", "education", "A child's education", "Fund the year they need it, not the year you worry."],
+              ["travel", "vacation", "Holidays you dream of", "Set aside for the trip before it is booked."],
+              ["retirement", "retirement", "A calm retirement", "A corpus that works while you rest."],
+            ].map(([img, g, t, d], i) => (
+              <Link key={img} href={`/calculators?g=${g}`} className={"life-c rv d" + (i % 4)} data-cursor="Plan it">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={`/illustrations/${img}.svg`} alt="" width={600} height={440} loading="lazy" />
+                <h3>{t}</h3><p>{d}</p>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section id="products">
         <div className="wrap">
           <div className="sh rv">
