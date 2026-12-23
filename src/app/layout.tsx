@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   title: { default: "Fiduciary Capital — Mutual funds & investment planning", template: "%s — Fiduciary Capital" },
   description: "AMFI registered mutual fund distributor. Mutual funds, PMS/AIF, SIF, bonds, insurance and goal-based planning. ARN-175518.",
 };
-export const viewport: Viewport = { themeColor: "#f3efe6", width: "device-width", initialScale: 1 };
+export const viewport: Viewport = { themeColor: "#f0e6d3", width: "device-width", initialScale: 1 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

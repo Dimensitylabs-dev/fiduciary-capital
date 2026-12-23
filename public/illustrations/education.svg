@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" role="img" aria-labelledby="t"><title id="t">Investing early funds a child's education</title>
-<rect width="600" height="440" rx="28" fill="#fbf1dc"/><circle cx="470" cy="104" r="64" fill="#e9a64a" opacity=".35"/><circle cx="470" cy="104" r="34" fill="#e9a64a"/>
-<g fill="#0b1f3a"><circle cx="90" cy="80" r="3"/><circle cx="240" cy="50" r="3"/><circle cx="330" cy="110" r="2.5"/></g>
-<g><rect x="40" y="320" width="46" height="60" rx="6" fill="#1f56a3"/><rect x="96" y="290" width="46" height="90" rx="6" fill="#1f56a3"/><rect x="152" y="256" width="46" height="124" rx="6" fill="#1f56a3"/><circle cx="63" cy="304" r="12" fill="#e9a64a"/><circle cx="119" cy="274" r="12" fill="#e9a64a"/><circle cx="175" cy="240" r="12" fill="#e9a64a"/></g>
-<g><path d="M300 330C300 310 360 300 400 318 440 300 500 310 500 330V372C460 358 430 362 400 376 370 362 340 358 300 372Z" fill="#fff" stroke="#0b1f3a" stroke-width="5" stroke-linejoin="round"/><path d="M400 318V376" stroke="#0b1f3a" stroke-width="5"/></g>
-<g><path d="M400 168L488 204L400 240L312 204Z" fill="#0b1f3a"/><path d="M352 226V262C352 276 448 276 448 262V226L400 246Z" fill="#1f56a3"/><path d="M488 204V252" stroke="#e9a64a" stroke-width="5" stroke-linecap="round"/><circle cx="488" cy="258" r="8" fill="#e9a64a"/></g>
+<rect width="600" height="440" rx="28" fill="#efe3cc"/><circle cx="470" cy="104" r="64" fill="#22b573" opacity=".35"/><circle cx="470" cy="104" r="34" fill="#22b573"/>
+<g fill="#0c2e24"><circle cx="90" cy="80" r="3"/><circle cx="240" cy="50" r="3"/><circle cx="330" cy="110" r="2.5"/></g>
+<g><rect x="40" y="320" width="46" height="60" rx="6" fill="#2c7a4b"/><rect x="96" y="290" width="46" height="90" rx="6" fill="#2c7a4b"/><rect x="152" y="256" width="46" height="124" rx="6" fill="#2c7a4b"/><circle cx="63" cy="304" r="12" fill="#22b573"/><circle cx="119" cy="274" r="12" fill="#22b573"/><circle cx="175" cy="240" r="12" fill="#22b573"/></g>
+<g><path d="M300 330C300 310 360 300 400 318 440 300 500 310 500 330V372C460 358 430 362 400 376 370 362 340 358 300 372Z" fill="#fff" stroke="#0c2e24" stroke-width="5" stroke-linejoin="round"/><path d="M400 318V376" stroke="#0c2e24" stroke-width="5"/></g>
+<g><path d="M400 168L488 204L400 240L312 204Z" fill="#0c2e24"/><path d="M352 226V262C352 276 448 276 448 262V226L400 246Z" fill="#2c7a4b"/><path d="M488 204V252" stroke="#22b573" stroke-width="5" stroke-linecap="round"/><circle cx="488" cy="258" r="8" fill="#22b573"/></g>
 </svg>

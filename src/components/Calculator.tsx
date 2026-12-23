@@ -84,8 +84,8 @@ export default function Calculator() {
       <svg id="chart" viewBox="0 0 320 120" role="img" aria-label="Growth chart">
         <defs>
           <linearGradient id="gr" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stopColor="#2f78bf" stopOpacity=".3" />
-            <stop offset="1" stopColor="#2f78bf" stopOpacity="0" />
+            <stop offset="0" stopColor="#6aa84f" stopOpacity=".3" />
+            <stop offset="1" stopColor="#6aa84f" stopOpacity="0" />
           </linearGradient>
         </defs>
         <path className="i" d={chart.inv} />
